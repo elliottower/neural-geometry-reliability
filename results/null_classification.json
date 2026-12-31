@@ -1,0 +1,157 @@
+{
+  "k": 7.6,
+  "thresholds": {
+    "uncorrected": 0.574,
+    "bonferroni": 0.763
+  },
+  "r_silencing": 0.9,
+  "sources": [
+    "results/power_table_latest.json",
+    "results/attenuation_ceiling_table.json"
+  ],
+  "metrics": {
+    "cloud_variance": {
+      "icc": 0.5043691911170971,
+      "ceiling": 0.8927230050523739,
+      "uncorrected": true,
+      "bonferroni": true
+    },
+    "centroid_distance": {
+      "icc": 0.32806642477022335,
+      "ceiling": 0.8419876676705877,
+      "uncorrected": true,
+      "bonferroni": true
+    },
+    "noise_variance": {
+      "icc": 0.3255014342806272,
+      "ceiling": 0.8409415219659153,
+      "uncorrected": true,
+      "bonferroni": true
+    },
+    "signal_noise_ratio": {
+      "icc": 0.17726866691550852,
+      "ceiling": 0.7475097384942939,
+      "uncorrected": true,
+      "bonferroni": false
+    },
+    "lda_accuracy": {
+      "icc": 0.13650322826611805,
+      "ceiling": 0.7008376792389646,
+      "uncorrected": true,
+      "bonferroni": false
+    },
+    "manifold_dimension": {
+      "icc": 0.11839615561631446,
+      "ceiling": 0.6742397366666248,
+      "uncorrected": true,
+      "bonferroni": false
+    },
+    "participation_ratio": {
+      "icc": 0.10610028929018098,
+      "ceiling": 0.6533237137900653,
+      "uncorrected": true,
+      "bonferroni": false
+    },
+    "bn_continuous_per_sqrt_n": {
+      "icc": 0.09131823149021673,
+      "ceiling": 0.6242817427111603,
+      "uncorrected": true,
+      "bonferroni": false
+    },
+    "center_alignment": {
+      "icc": 0.07793377327049661,
+      "ceiling": 0.5933021491313526,
+      "uncorrected": true,
+      "bonferroni": false
+    },
+    "er_normalized": {
+      "icc": 0.07459820155710335,
+      "ceiling": 0.5847323972271539,
+      "uncorrected": true,
+      "bonferroni": false
+    },
+    "bn_per_sqrt_n": {
+      "icc": 0.054697989863082046,
+      "ceiling": 0.5243045145037976,
+      "uncorrected": false,
+      "bonferroni": false
+    },
+    "commutativity_continuous": {
+      "icc": 0.05450976212750276,
+      "ceiling": 0.5236406534212144,
+      "uncorrected": false,
+      "bonferroni": false
+    },
+    "seis": {
+      "icc": 0.05084349242614139,
+      "ceiling": 0.5102851031985088,
+      "uncorrected": false,
+      "bonferroni": false
+    },
+    "manifold_radius": {
+      "icc": -0.011179420477902066,
+      "ceiling": 0.0,
+      "uncorrected": false,
+      "bonferroni": false
+    },
+    "rotation_angle": {
+      "icc": -0.15935019127853703,
+      "ceiling": 0.0,
+      "uncorrected": false,
+      "bonferroni": false
+    },
+    "commutativity": {
+      "icc": -0.1715203194973054,
+      "ceiling": 0.0,
+      "uncorrected": false,
+      "bonferroni": false
+    }
+  },
+  "uncorrected": {
+    "clear": [
+      "cloud_variance",
+      "centroid_distance",
+      "noise_variance",
+      "signal_noise_ratio",
+      "lda_accuracy",
+      "manifold_dimension",
+      "participation_ratio",
+      "bn_continuous_per_sqrt_n",
+      "center_alignment",
+      "er_normalized"
+    ],
+    "n_clear": 10,
+    "boundary_icc": {
+      "0.7": 0.1047465768423451,
+      "0.9": 0.07062028460054427,
+      "1.0": 0.060727771869009246
+    },
+    "n_clear_by_r": {
+      "0.7": 7,
+      "0.9": 10,
+      "1.0": 10
+    }
+  },
+  "bonferroni": {
+    "clear": [
+      "cloud_variance",
+      "centroid_distance",
+      "noise_variance"
+    ],
+    "n_clear": 3,
+    "boundary_icc": {
+      "0.7": 0.3939737884525563,
+      "0.9": 0.19420622169523774,
+      "1.0": 0.1549275849282295
+    },
+    "n_clear_by_r": {
+      "0.7": 1,
+      "0.9": 3,
+      "1.0": 4
+    }
+  },
+  "cloud_variance_detectable_true_rho": {
+    "uncorrected": 0.642976597165573,
+    "bonferroni": 0.8546884035493593
+  }
+}

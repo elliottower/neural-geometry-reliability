@@ -1,0 +1,29 @@
+{
+  "description": "Attenuation ceiling analysis for the reliability paper",
+  "n_regions": 12,
+  "detection_thresholds": {
+    "alpha_0.05": 0.574,
+    "bonferroni_19_tests": 0.763
+  },
+  "assumed_silencing_reliability": 0.9,
+  "ceiling_table": {
+    "columns": ["k=3", "k=5", "k=8", "k=12", "k=17", "k=25", "k=40"],
+    "rows": {
+      "ICC=0.050": [0.35, 0.43, 0.52, 0.59, 0.65, 0.72, 0.78],
+      "ICC=0.075": [0.42, 0.51, 0.60, 0.67, 0.72, 0.78, 0.83],
+      "ICC=0.100": [0.47, 0.57, 0.65, 0.72, 0.77, 0.81, 0.86],
+      "ICC=0.150": [0.56, 0.65, 0.73, 0.78, 0.82, 0.86, 0.89],
+      "ICC=0.500": [0.82, 0.87, 0.89, 0.91, 0.92, 0.93, 0.94]
+    }
+  },
+  "sessions_needed_to_clear_threshold": {
+    "alpha_0.05": {"ICC=0.05": 11, "ICC=0.075": 8, "ICC=0.10": 6, "ICC=0.15": 4},
+    "bonferroni": {"ICC=0.05": 35, "ICC=0.075": 23, "ICC=0.10": 17, "ICC=0.15": 11}
+  },
+  "steinmetz_sessions_per_region": {
+    "SSs": 1, "MOp": 3, "VISl": 3, "VISpm": 4, "ORB": 5, "SSp": 5,
+    "RSP": 9, "PL": 10, "ACA": 11, "VISam": 11, "VISp": 12, "MOs": 17
+  },
+  "steinmetz_session_summary": {"mean": 7.6, "median": 7.0, "min": 1, "max": 17},
+  "key_finding": "At ICC=0.05 with k=3 sessions, the maximum observable correlation is 0.35, below the detection threshold of 0.574. The experiment was mathematically incapable of producing a significant result for regions with few sessions."
+}

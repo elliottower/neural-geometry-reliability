@@ -1,0 +1,1481 @@
+{
+  "analysis": "PREREG H1 v2: Svoboda ALM photoinhibition LDA \u2014 CORRECTED WINDOWS",
+  "prereg": "PREREG_lda_vs_bn_v2.md",
+  "bug_fixed": "v1 used start_time + (0.0, 0.3) = pre-stimulus baseline; v2 uses pole_in_time + (2.5, 3.0) = late delay",
+  "timestamp": "2026-07-28T10:56:21.508197+00:00",
+  "window_summaries": {
+    "v1_original__start_time_0.0_0.3": {
+      "align": "start_time",
+      "window": [
+        0.0,
+        0.3
+      ],
+      "n_sessions": 47,
+      "lda_ctrl_mean": 0.5247402627692686,
+      "lda_ctrl_std": 0.05535918124901768,
+      "lda_stim_mean": 0.5121916805208864,
+      "lda_stim_std": 0.06772988910927838,
+      "mean_diff": -0.012548582248382041,
+      "n_decreased": 27,
+      "wilcoxon_stat": 480.0,
+      "wilcoxon_p": 0.38030640269835203,
+      "cohen_d": -0.14119357930654117,
+      "h1_holds": true
+    },
+    "late_delay__pole_in_time_2.5_3.0": {
+      "align": "pole_in_time",
+      "window": [
+        2.5,
+        3.0
+      ],
+      "n_sessions": 47,
+      "lda_ctrl_mean": 0.8273581608131935,
+      "lda_ctrl_std": 0.07998943415388696,
+      "lda_stim_mean": 0.6733877242144091,
+      "lda_stim_std": 0.12094266055722118,
+      "mean_diff": -0.15397043659878445,
+      "n_decreased": 44,
+      "wilcoxon_stat": 21.0,
+      "wilcoxon_p": 6.352252057695296e-12,
+      "cohen_d": -1.454701072723104,
+      "h1_holds": true
+    },
+    "response__stop_time_minus2_0.5_1.0": {
+      "align": "stop_time_minus_2s",
+      "window": [
+        0.5,
+        1.0
+      ],
+      "n_sessions": 47,
+      "lda_ctrl_mean": 0.8505130177655948,
+      "lda_ctrl_std": 0.08139739746883633,
+      "lda_stim_mean": 0.7277324585994646,
+      "lda_stim_std": 0.12363809764033526,
+      "mean_diff": -0.12278055916613023,
+      "n_decreased": 39,
+      "wilcoxon_stat": 86.0,
+      "wilcoxon_p": 2.026055767601065e-08,
+      "cohen_d": -1.0041355097795117,
+      "h1_holds": true
+    }
+  },
+  "per_window_sessions": {
+    "v1_original__start_time_0.0_0.3": [
+      {
+        "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180125T191601.nwb",
+        "n_units": 20,
+        "n_ctrl": 168,
+        "n_stim": 30,
+        "lda_ctrl": 0.47040998217468805,
+        "lda_stim": 0.5,
+        "lda_diff": 0.029590017825311954,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180126T122506.nwb",
+        "n_units": 22,
+        "n_ctrl": 183,
+        "n_stim": 29,
+        "lda_ctrl": 0.5472972972972973,
+        "lda_stim": 0.36666666666666664,
+        "lda_diff": -0.18063063063063062,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180128T220037.nwb",
+        "n_units": 22,
+        "n_ctrl": 270,
+        "n_stim": 48,
+        "lda_ctrl": 0.6148148148148149,
+        "lda_stim": 0.6066666666666667,
+        "lda_diff": -0.008148148148148238,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD13_sub-BAYLORCD13_ses-20171212T131814.nwb",
+        "n_units": 22,
+        "n_ctrl": 89,
+        "n_stim": 30,
+        "lda_ctrl": 0.6516339869281046,
+        "lda_stim": 0.5666666666666667,
+        "lda_diff": -0.08496732026143794,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD13_sub-BAYLORCD13_ses-20171213T135007.nwb",
+        "n_units": 14,
+        "n_ctrl": 220,
+        "n_stim": 62,
+        "lda_ctrl": 0.5727272727272728,
+        "lda_stim": 0.4987179487179487,
+        "lda_diff": -0.07400932400932403,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD13_sub-BAYLORCD13_ses-20171214T103426.nwb",
+        "n_units": 19,
+        "n_ctrl": 229,
+        "n_stim": 64,
+        "lda_ctrl": 0.528599033816425,
+        "lda_stim": 0.6076923076923076,
+        "lda_diff": 0.07909327387588261,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171024T112103.nwb",
+        "n_units": 43,
+        "n_ctrl": 164,
+        "n_stim": 52,
+        "lda_ctrl": 0.4753787878787879,
+        "lda_stim": 0.4581818181818182,
+        "lda_diff": -0.01719696969696971,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171025T114022.nwb",
+        "n_units": 42,
+        "n_ctrl": 194,
+        "n_stim": 75,
+        "lda_ctrl": 0.5516869095816465,
+        "lda_stim": 0.5466666666666666,
+        "lda_diff": -0.005020242914979822,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171026T150956.nwb",
+        "n_units": 27,
+        "n_ctrl": 328,
+        "n_stim": 151,
+        "lda_ctrl": 0.5699766899766899,
+        "lda_stim": 0.40989247311827953,
+        "lda_diff": -0.1600842168584104,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171027T115804.nwb",
+        "n_units": 43,
+        "n_ctrl": 237,
+        "n_stim": 100,
+        "lda_ctrl": 0.4644503546099291,
+        "lda_stim": 0.53,
+        "lda_diff": 0.06554964539007091,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171028T165746.nwb",
+        "n_units": 40,
+        "n_ctrl": 221,
+        "n_stim": 98,
+        "lda_ctrl": 0.5384848484848486,
+        "lda_stim": 0.5010526315789473,
+        "lda_diff": -0.03743221690590126,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170610T135720.nwb",
+        "n_units": 64,
+        "n_ctrl": 235,
+        "n_stim": 70,
+        "lda_ctrl": 0.6042553191489362,
+        "lda_stim": 0.47142857142857136,
+        "lda_diff": -0.1328267477203648,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170612T125622.nwb",
+        "n_units": 32,
+        "n_ctrl": 173,
+        "n_stim": 47,
+        "lda_ctrl": 0.5203361344537815,
+        "lda_stim": 0.54,
+        "lda_diff": 0.019663865546218573,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170614T111143.nwb",
+        "n_units": 39,
+        "n_ctrl": 268,
+        "n_stim": 81,
+        "lda_ctrl": 0.4440251572327044,
+        "lda_stim": 0.5066176470588235,
+        "lda_diff": 0.06259248982611909,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171016T121417.nwb",
+        "n_units": 37,
+        "n_ctrl": 156,
+        "n_stim": 62,
+        "lda_ctrl": 0.4161290322580646,
+        "lda_stim": 0.5628205128205128,
+        "lda_diff": 0.14669148056244824,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171017T114425.nwb",
+        "n_units": 53,
+        "n_ctrl": 219,
+        "n_stim": 67,
+        "lda_ctrl": 0.5709302325581396,
+        "lda_stim": 0.4483516483516484,
+        "lda_diff": -0.12257858420649115,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171018T123550.nwb",
+        "n_units": 67,
+        "n_ctrl": 275,
+        "n_stim": 89,
+        "lda_ctrl": 0.6109090909090908,
+        "lda_stim": 0.48300653594771237,
+        "lda_diff": -0.12790255496137848,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171019T123347.nwb",
+        "n_units": 62,
+        "n_ctrl": 226,
+        "n_stim": 121,
+        "lda_ctrl": 0.5309178743961352,
+        "lda_stim": 0.4876666666666667,
+        "lda_diff": -0.043251207729468555,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171020T124659.nwb",
+        "n_units": 63,
+        "n_ctrl": 311,
+        "n_stim": 134,
+        "lda_ctrl": 0.562621607782898,
+        "lda_stim": 0.4928774928774929,
+        "lda_diff": -0.06974411490540516,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170610T122530.nwb",
+        "n_units": 63,
+        "n_ctrl": 282,
+        "n_stim": 86,
+        "lda_ctrl": 0.4292606516290727,
+        "lda_stim": 0.4189542483660131,
+        "lda_diff": -0.010306403263059594,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170611T124136.nwb",
+        "n_units": 60,
+        "n_ctrl": 273,
+        "n_stim": 84,
+        "lda_ctrl": 0.5202693602693602,
+        "lda_stim": 0.5095588235294117,
+        "lda_diff": -0.010710536739948484,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170612T115219.nwb",
+        "n_units": 46,
+        "n_ctrl": 305,
+        "n_stim": 93,
+        "lda_ctrl": 0.5803278688524591,
+        "lda_stim": 0.46081871345029235,
+        "lda_diff": -0.11950915540216678,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170613T123812.nwb",
+        "n_units": 40,
+        "n_ctrl": 341,
+        "n_stim": 103,
+        "lda_ctrl": 0.5222506393861892,
+        "lda_stim": 0.5819047619047619,
+        "lda_diff": 0.059654122518572716,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170614T094441.nwb",
+        "n_units": 35,
+        "n_ctrl": 261,
+        "n_stim": 81,
+        "lda_ctrl": 0.5591436865021772,
+        "lda_stim": 0.6176470588235294,
+        "lda_diff": 0.058503372321352276,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170602T114550.nwb",
+        "n_units": 52,
+        "n_ctrl": 365,
+        "n_stim": 114,
+        "lda_ctrl": 0.4657534246575342,
+        "lda_stim": 0.6134387351778656,
+        "lda_diff": 0.1476853105203314,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170603T153540.nwb",
+        "n_units": 67,
+        "n_ctrl": 334,
+        "n_stim": 98,
+        "lda_ctrl": 0.4640886476707372,
+        "lda_stim": 0.49105263157894735,
+        "lda_diff": 0.026963983908210143,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170604T150059.nwb",
+        "n_units": 67,
+        "n_ctrl": 296,
+        "n_stim": 107,
+        "lda_ctrl": 0.4868361581920905,
+        "lda_stim": 0.49523809523809526,
+        "lda_diff": 0.008401937046004782,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170605T123139.nwb",
+        "n_units": 58,
+        "n_ctrl": 243,
+        "n_stim": 71,
+        "lda_ctrl": 0.43639455782312925,
+        "lda_stim": 0.5057142857142857,
+        "lda_diff": 0.06931972789115642,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170606T094050.nwb",
+        "n_units": 37,
+        "n_ctrl": 258,
+        "n_stim": 80,
+        "lda_ctrl": 0.5040723981900453,
+        "lda_stim": 0.5375,
+        "lda_diff": 0.03342760180995463,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170607T130355.nwb",
+        "n_units": 27,
+        "n_ctrl": 225,
+        "n_stim": 87,
+        "lda_ctrl": 0.5111111111111111,
+        "lda_stim": 0.6437908496732027,
+        "lda_diff": 0.1326797385620916,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170602T095359.nwb",
+        "n_units": 34,
+        "n_ctrl": 220,
+        "n_stim": 49,
+        "lda_ctrl": 0.5363636363636364,
+        "lda_stim": 0.49777777777777776,
+        "lda_diff": -0.03858585858585861,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170603T122807.nwb",
+        "n_units": 51,
+        "n_ctrl": 323,
+        "n_stim": 78,
+        "lda_ctrl": 0.5659615384615384,
+        "lda_stim": 0.5625,
+        "lda_diff": -0.003461538461538405,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170604T121032.nwb",
+        "n_units": 27,
+        "n_ctrl": 222,
+        "n_stim": 38,
+        "lda_ctrl": 0.44979797979797975,
+        "lda_stim": 0.6071428571428571,
+        "lda_diff": 0.15734487734487734,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170605T093327.nwb",
+        "n_units": 32,
+        "n_ctrl": 169,
+        "n_stim": 28,
+        "lda_ctrl": 0.5500891265597148,
+        "lda_stim": 0.4,
+        "lda_diff": -0.15008912655971474,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170607T094337.nwb",
+        "n_units": 33,
+        "n_ctrl": 217,
+        "n_stim": 59,
+        "lda_ctrl": 0.5249471458773785,
+        "lda_stim": 0.5075757575757576,
+        "lda_diff": -0.017371388301620883,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314746_sub-anm00314746_ses-20151020T093604.nwb",
+        "n_units": 23,
+        "n_ctrl": 213,
+        "n_stim": 63,
+        "lda_ctrl": 0.5066445182724253,
+        "lda_stim": 0.5217948717948718,
+        "lda_diff": 0.015150353522446536,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314746_sub-anm00314746_ses-20151021T112541.nwb",
+        "n_units": 19,
+        "n_ctrl": 191,
+        "n_stim": 55,
+        "lda_ctrl": 0.5499325236167342,
+        "lda_stim": 0.509090909090909,
+        "lda_diff": -0.04084161452582513,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314746_sub-anm00314746_ses-20151022T151738.nwb",
+        "n_units": 21,
+        "n_ctrl": 202,
+        "n_stim": 56,
+        "lda_ctrl": 0.48987804878048785,
+        "lda_stim": 0.4803030303030303,
+        "lda_diff": -0.009575018477457564,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314756_sub-anm00314756_ses-20151020T194211.nwb",
+        "n_units": 20,
+        "n_ctrl": 163,
+        "n_stim": 46,
+        "lda_ctrl": 0.5702651515151514,
+        "lda_stim": 0.5644444444444444,
+        "lda_diff": -0.005820707070707032,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314757_sub-anm00314757_ses-20151020T173731.nwb",
+        "n_units": 13,
+        "n_ctrl": 192,
+        "n_stim": 54,
+        "lda_ctrl": 0.531578947368421,
+        "lda_stim": 0.48,
+        "lda_diff": -0.05157894736842106,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151020T104930.nwb",
+        "n_units": 24,
+        "n_ctrl": 199,
+        "n_stim": 63,
+        "lda_ctrl": 0.46692307692307694,
+        "lda_stim": 0.5987179487179486,
+        "lda_diff": 0.13179487179487165,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151021T101014.nwb",
+        "n_units": 14,
+        "n_ctrl": 227,
+        "n_stim": 68,
+        "lda_ctrl": 0.5412560386473431,
+        "lda_stim": 0.5131868131868133,
+        "lda_diff": -0.028069225460529812,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151022T112047.nwb",
+        "n_units": 10,
+        "n_ctrl": 202,
+        "n_stim": 55,
+        "lda_ctrl": 0.484390243902439,
+        "lda_stim": 0.4909090909090909,
+        "lda_diff": 0.0065188470066518955,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151023T094901.nwb",
+        "n_units": 14,
+        "n_ctrl": 146,
+        "n_stim": 43,
+        "lda_ctrl": 0.47264367816091957,
+        "lda_stim": 0.3,
+        "lda_diff": -0.17264367816091958,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151020T155230.nwb",
+        "n_units": 23,
+        "n_ctrl": 242,
+        "n_stim": 74,
+        "lda_ctrl": 0.5662414965986394,
+        "lda_stim": 0.5666666666666667,
+        "lda_diff": 0.00042517006802722523,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151021T164427.nwb",
+        "n_units": 39,
+        "n_ctrl": 213,
+        "n_stim": 61,
+        "lda_ctrl": 0.4831672203765227,
+        "lda_stim": 0.558974358974359,
+        "lda_diff": 0.07580713859783628,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151022T163913.nwb",
+        "n_units": 10,
+        "n_ctrl": 105,
+        "n_stim": 27,
+        "lda_ctrl": 0.6476190476190476,
+        "lda_stim": 0.4533333333333333,
+        "lda_diff": -0.19428571428571434,
+        "lda_decreased": true
+      }
+    ],
+    "late_delay__pole_in_time_2.5_3.0": [
+      {
+        "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180125T191601.nwb",
+        "n_units": 20,
+        "n_ctrl": 168,
+        "n_stim": 30,
+        "lda_ctrl": 0.8513368983957219,
+        "lda_stim": 0.6666666666666667,
+        "lda_diff": -0.18467023172905517,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180126T122506.nwb",
+        "n_units": 22,
+        "n_ctrl": 183,
+        "n_stim": 29,
+        "lda_ctrl": 0.7423423423423424,
+        "lda_stim": 0.43999999999999995,
+        "lda_diff": -0.3023423423423425,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180128T220037.nwb",
+        "n_units": 22,
+        "n_ctrl": 270,
+        "n_stim": 48,
+        "lda_ctrl": 0.7962962962962963,
+        "lda_stim": 0.5644444444444445,
+        "lda_diff": -0.23185185185185175,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD13_sub-BAYLORCD13_ses-20171212T131814.nwb",
+        "n_units": 22,
+        "n_ctrl": 89,
+        "n_stim": 30,
+        "lda_ctrl": 0.6836601307189543,
+        "lda_stim": 0.4666666666666667,
+        "lda_diff": -0.2169934640522876,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD13_sub-BAYLORCD13_ses-20171213T135007.nwb",
+        "n_units": 14,
+        "n_ctrl": 220,
+        "n_stim": 62,
+        "lda_ctrl": 0.7318181818181817,
+        "lda_stim": 0.5961538461538463,
+        "lda_diff": -0.13566433566433544,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD13_sub-BAYLORCD13_ses-20171214T103426.nwb",
+        "n_units": 19,
+        "n_ctrl": 229,
+        "n_stim": 64,
+        "lda_ctrl": 0.7771014492753624,
+        "lda_stim": 0.5923076923076923,
+        "lda_diff": -0.1847937569676701,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171024T112103.nwb",
+        "n_units": 43,
+        "n_ctrl": 164,
+        "n_stim": 52,
+        "lda_ctrl": 0.8537878787878789,
+        "lda_stim": 0.6090909090909091,
+        "lda_diff": -0.24469696969696975,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171025T114022.nwb",
+        "n_units": 42,
+        "n_ctrl": 194,
+        "n_stim": 75,
+        "lda_ctrl": 0.9276653171390012,
+        "lda_stim": 0.5599999999999999,
+        "lda_diff": -0.3676653171390013,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171026T150956.nwb",
+        "n_units": 27,
+        "n_ctrl": 328,
+        "n_stim": 151,
+        "lda_ctrl": 0.9572027972027973,
+        "lda_stim": 0.8083870967741935,
+        "lda_diff": -0.14881570042860381,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171027T115804.nwb",
+        "n_units": 43,
+        "n_ctrl": 237,
+        "n_stim": 100,
+        "lda_ctrl": 0.9451241134751772,
+        "lda_stim": 0.76,
+        "lda_diff": -0.1851241134751772,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171028T165746.nwb",
+        "n_units": 40,
+        "n_ctrl": 221,
+        "n_stim": 98,
+        "lda_ctrl": 0.9186868686868686,
+        "lda_stim": 0.8473684210526315,
+        "lda_diff": -0.071318447634237,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170610T135720.nwb",
+        "n_units": 64,
+        "n_ctrl": 235,
+        "n_stim": 70,
+        "lda_ctrl": 0.7234042553191489,
+        "lda_stim": 0.6857142857142857,
+        "lda_diff": -0.03768996960486315,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170612T125622.nwb",
+        "n_units": 32,
+        "n_ctrl": 173,
+        "n_stim": 47,
+        "lda_ctrl": 0.8500840336134454,
+        "lda_stim": 0.7022222222222221,
+        "lda_diff": -0.14786181139122334,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170614T111143.nwb",
+        "n_units": 39,
+        "n_ctrl": 268,
+        "n_stim": 81,
+        "lda_ctrl": 0.5711390635918938,
+        "lda_stim": 0.5691176470588235,
+        "lda_diff": -0.0020214165330703082,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171016T121417.nwb",
+        "n_units": 37,
+        "n_ctrl": 156,
+        "n_stim": 62,
+        "lda_ctrl": 0.8076612903225806,
+        "lda_stim": 0.6269230769230769,
+        "lda_diff": -0.1807382133995037,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171017T114425.nwb",
+        "n_units": 53,
+        "n_ctrl": 219,
+        "n_stim": 67,
+        "lda_ctrl": 0.8172304439746301,
+        "lda_stim": 0.5065934065934066,
+        "lda_diff": -0.3106370373812235,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171018T123550.nwb",
+        "n_units": 67,
+        "n_ctrl": 275,
+        "n_stim": 89,
+        "lda_ctrl": 0.8618181818181819,
+        "lda_stim": 0.6607843137254903,
+        "lda_diff": -0.20103386809269164,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171019T123347.nwb",
+        "n_units": 62,
+        "n_ctrl": 226,
+        "n_stim": 121,
+        "lda_ctrl": 0.8581642512077294,
+        "lda_stim": 0.6533333333333333,
+        "lda_diff": -0.2048309178743961,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171020T124659.nwb",
+        "n_units": 63,
+        "n_ctrl": 311,
+        "n_stim": 134,
+        "lda_ctrl": 0.7654377880184331,
+        "lda_stim": 0.5971509971509972,
+        "lda_diff": -0.16828679086743592,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170610T122530.nwb",
+        "n_units": 63,
+        "n_ctrl": 282,
+        "n_stim": 86,
+        "lda_ctrl": 0.787280701754386,
+        "lda_stim": 0.662091503267974,
+        "lda_diff": -0.12518919848641208,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170611T124136.nwb",
+        "n_units": 60,
+        "n_ctrl": 273,
+        "n_stim": 84,
+        "lda_ctrl": 0.7327946127946128,
+        "lda_stim": 0.5132352941176471,
+        "lda_diff": -0.21955931867696565,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170612T115219.nwb",
+        "n_units": 46,
+        "n_ctrl": 305,
+        "n_stim": 93,
+        "lda_ctrl": 0.8885245901639344,
+        "lda_stim": 0.7859649122807018,
+        "lda_diff": -0.10255967788323261,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170613T123812.nwb",
+        "n_units": 40,
+        "n_ctrl": 341,
+        "n_stim": 103,
+        "lda_ctrl": 0.7651321398124467,
+        "lda_stim": 0.5423809523809523,
+        "lda_diff": -0.22275118743149436,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170614T094441.nwb",
+        "n_units": 35,
+        "n_ctrl": 261,
+        "n_stim": 81,
+        "lda_ctrl": 0.843178519593614,
+        "lda_stim": 0.7264705882352941,
+        "lda_diff": -0.11670793135831992,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170602T114550.nwb",
+        "n_units": 52,
+        "n_ctrl": 365,
+        "n_stim": 114,
+        "lda_ctrl": 0.9342465753424657,
+        "lda_stim": 0.8249011857707508,
+        "lda_diff": -0.10934538957171491,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170603T153540.nwb",
+        "n_units": 67,
+        "n_ctrl": 334,
+        "n_stim": 98,
+        "lda_ctrl": 0.8922207146087743,
+        "lda_stim": 0.726842105263158,
+        "lda_diff": -0.16537860934561632,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170604T150059.nwb",
+        "n_units": 67,
+        "n_ctrl": 296,
+        "n_stim": 107,
+        "lda_ctrl": 0.8715254237288136,
+        "lda_stim": 0.5965367965367966,
+        "lda_diff": -0.274988627192017,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170605T123139.nwb",
+        "n_units": 58,
+        "n_ctrl": 243,
+        "n_stim": 71,
+        "lda_ctrl": 0.8846938775510204,
+        "lda_stim": 0.52,
+        "lda_diff": -0.36469387755102034,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170606T094050.nwb",
+        "n_units": 37,
+        "n_ctrl": 258,
+        "n_stim": 80,
+        "lda_ctrl": 0.8488687782805429,
+        "lda_stim": 0.5,
+        "lda_diff": -0.34886877828054286,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170607T130355.nwb",
+        "n_units": 27,
+        "n_ctrl": 225,
+        "n_stim": 87,
+        "lda_ctrl": 0.9155555555555555,
+        "lda_stim": 0.769281045751634,
+        "lda_diff": -0.14627450980392143,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170602T095359.nwb",
+        "n_units": 34,
+        "n_ctrl": 220,
+        "n_stim": 49,
+        "lda_ctrl": 0.8045454545454545,
+        "lda_stim": 0.6355555555555557,
+        "lda_diff": -0.1689898989898988,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170603T122807.nwb",
+        "n_units": 51,
+        "n_ctrl": 323,
+        "n_stim": 78,
+        "lda_ctrl": 0.8698076923076924,
+        "lda_stim": 0.7066666666666667,
+        "lda_diff": -0.16314102564102573,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170604T121032.nwb",
+        "n_units": 27,
+        "n_ctrl": 222,
+        "n_stim": 38,
+        "lda_ctrl": 0.7702020202020201,
+        "lda_stim": 0.6678571428571429,
+        "lda_diff": -0.10234487734487718,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170605T093327.nwb",
+        "n_units": 32,
+        "n_ctrl": 169,
+        "n_stim": 28,
+        "lda_ctrl": 0.8814616755793226,
+        "lda_stim": 0.62,
+        "lda_diff": -0.26146167557932265,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170607T094337.nwb",
+        "n_units": 33,
+        "n_ctrl": 217,
+        "n_stim": 59,
+        "lda_ctrl": 0.8247357293868921,
+        "lda_stim": 0.696969696969697,
+        "lda_diff": -0.12776603241719509,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314746_sub-anm00314746_ses-20151020T093604.nwb",
+        "n_units": 23,
+        "n_ctrl": 213,
+        "n_stim": 63,
+        "lda_ctrl": 0.8776301218161683,
+        "lda_stim": 0.8576923076923076,
+        "lda_diff": -0.019937814123860642,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314746_sub-anm00314746_ses-20151021T112541.nwb",
+        "n_units": 19,
+        "n_ctrl": 191,
+        "n_stim": 55,
+        "lda_ctrl": 0.8373819163292848,
+        "lda_stim": 0.7454545454545455,
+        "lda_diff": -0.09192737087473934,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314746_sub-anm00314746_ses-20151022T151738.nwb",
+        "n_units": 21,
+        "n_ctrl": 202,
+        "n_stim": 56,
+        "lda_ctrl": 0.8165853658536586,
+        "lda_stim": 0.890909090909091,
+        "lda_diff": 0.07432372505543239,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314756_sub-anm00314756_ses-20151020T194211.nwb",
+        "n_units": 20,
+        "n_ctrl": 163,
+        "n_stim": 46,
+        "lda_ctrl": 0.8030303030303031,
+        "lda_stim": 0.8955555555555555,
+        "lda_diff": 0.09252525252525245,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314757_sub-anm00314757_ses-20151020T173731.nwb",
+        "n_units": 13,
+        "n_ctrl": 192,
+        "n_stim": 54,
+        "lda_ctrl": 0.7808367071524966,
+        "lda_stim": 0.76,
+        "lda_diff": -0.020836707152496636,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151020T104930.nwb",
+        "n_units": 24,
+        "n_ctrl": 199,
+        "n_stim": 63,
+        "lda_ctrl": 0.8743589743589745,
+        "lda_stim": 0.7782051282051282,
+        "lda_diff": -0.09615384615384626,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151021T101014.nwb",
+        "n_units": 14,
+        "n_ctrl": 227,
+        "n_stim": 68,
+        "lda_ctrl": 0.5990338164251208,
+        "lda_stim": 0.48681318681318686,
+        "lda_diff": -0.11222062961193391,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151022T112047.nwb",
+        "n_units": 10,
+        "n_ctrl": 202,
+        "n_stim": 55,
+        "lda_ctrl": 0.881341463414634,
+        "lda_stim": 0.5636363636363636,
+        "lda_diff": -0.31770509977827044,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151023T094901.nwb",
+        "n_units": 14,
+        "n_ctrl": 146,
+        "n_stim": 43,
+        "lda_ctrl": 0.8625287356321838,
+        "lda_stim": 0.8416666666666666,
+        "lda_diff": -0.020862068965517233,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151020T155230.nwb",
+        "n_units": 23,
+        "n_ctrl": 242,
+        "n_stim": 74,
+        "lda_ctrl": 0.8346938775510205,
+        "lda_stim": 0.839047619047619,
+        "lda_diff": 0.004353741496598507,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151021T164427.nwb",
+        "n_units": 39,
+        "n_ctrl": 213,
+        "n_stim": 61,
+        "lda_ctrl": 0.8684385382059799,
+        "lda_stim": 0.7692307692307693,
+        "lda_diff": -0.09920776897521066,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151022T163913.nwb",
+        "n_units": 10,
+        "n_ctrl": 105,
+        "n_stim": 27,
+        "lda_ctrl": 0.895238095238095,
+        "lda_stim": 0.8133333333333332,
+        "lda_diff": -0.08190476190476181,
+        "lda_decreased": true
+      }
+    ],
+    "response__stop_time_minus2_0.5_1.0": [
+      {
+        "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180125T191601.nwb",
+        "n_units": 20,
+        "n_ctrl": 168,
+        "n_stim": 30,
+        "lda_ctrl": 0.8688057040998217,
+        "lda_stim": 0.7333333333333333,
+        "lda_diff": -0.13547237076648844,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180126T122506.nwb",
+        "n_units": 22,
+        "n_ctrl": 183,
+        "n_stim": 29,
+        "lda_ctrl": 0.8186186186186186,
+        "lda_stim": 0.5933333333333334,
+        "lda_diff": -0.22528528528528524,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180128T220037.nwb",
+        "n_units": 22,
+        "n_ctrl": 270,
+        "n_stim": 48,
+        "lda_ctrl": 0.8814814814814815,
+        "lda_stim": 0.731111111111111,
+        "lda_diff": -0.1503703703703705,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD13_sub-BAYLORCD13_ses-20171212T131814.nwb",
+        "n_units": 22,
+        "n_ctrl": 89,
+        "n_stim": 30,
+        "lda_ctrl": 0.8320261437908496,
+        "lda_stim": 0.4333333333333333,
+        "lda_diff": -0.3986928104575163,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD13_sub-BAYLORCD13_ses-20171213T135007.nwb",
+        "n_units": 14,
+        "n_ctrl": 220,
+        "n_stim": 62,
+        "lda_ctrl": 0.7227272727272728,
+        "lda_stim": 0.5641025641025641,
+        "lda_diff": -0.15862470862470868,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD13_sub-BAYLORCD13_ses-20171214T103426.nwb",
+        "n_units": 19,
+        "n_ctrl": 229,
+        "n_stim": 64,
+        "lda_ctrl": 0.8118840579710145,
+        "lda_stim": 0.6884615384615385,
+        "lda_diff": -0.12342251950947603,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171024T112103.nwb",
+        "n_units": 43,
+        "n_ctrl": 164,
+        "n_stim": 52,
+        "lda_ctrl": 0.9265151515151515,
+        "lda_stim": 0.650909090909091,
+        "lda_diff": -0.2756060606060605,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171025T114022.nwb",
+        "n_units": 42,
+        "n_ctrl": 194,
+        "n_stim": 75,
+        "lda_ctrl": 0.9484480431848853,
+        "lda_stim": 0.6399999999999999,
+        "lda_diff": -0.3084480431848854,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171026T150956.nwb",
+        "n_units": 27,
+        "n_ctrl": 328,
+        "n_stim": 151,
+        "lda_ctrl": 0.9847086247086247,
+        "lda_stim": 0.8806451612903228,
+        "lda_diff": -0.10406346341830197,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171027T115804.nwb",
+        "n_units": 43,
+        "n_ctrl": 237,
+        "n_stim": 100,
+        "lda_ctrl": 0.95354609929078,
+        "lda_stim": 0.8099999999999999,
+        "lda_diff": -0.1435460992907801,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171028T165746.nwb",
+        "n_units": 40,
+        "n_ctrl": 221,
+        "n_stim": 98,
+        "lda_ctrl": 0.8958585858585859,
+        "lda_stim": 0.8073684210526315,
+        "lda_diff": -0.0884901648059544,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170610T135720.nwb",
+        "n_units": 64,
+        "n_ctrl": 235,
+        "n_stim": 70,
+        "lda_ctrl": 0.851063829787234,
+        "lda_stim": 0.6571428571428571,
+        "lda_diff": -0.1939209726443769,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170612T125622.nwb",
+        "n_units": 32,
+        "n_ctrl": 173,
+        "n_stim": 47,
+        "lda_ctrl": 0.8726050420168068,
+        "lda_stim": 0.6355555555555555,
+        "lda_diff": -0.23704948646125124,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170614T111143.nwb",
+        "n_units": 39,
+        "n_ctrl": 268,
+        "n_stim": 81,
+        "lda_ctrl": 0.6720475192173305,
+        "lda_stim": 0.6286764705882353,
+        "lda_diff": -0.043371048629095243,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171016T121417.nwb",
+        "n_units": 37,
+        "n_ctrl": 156,
+        "n_stim": 62,
+        "lda_ctrl": 0.8852822580645162,
+        "lda_stim": 0.5628205128205128,
+        "lda_diff": -0.3224617452440034,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171017T114425.nwb",
+        "n_units": 53,
+        "n_ctrl": 219,
+        "n_stim": 67,
+        "lda_ctrl": 0.7760042283298098,
+        "lda_stim": 0.5538461538461539,
+        "lda_diff": -0.22215807448365588,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171018T123550.nwb",
+        "n_units": 67,
+        "n_ctrl": 275,
+        "n_stim": 89,
+        "lda_ctrl": 0.8727272727272727,
+        "lda_stim": 0.5627450980392157,
+        "lda_diff": -0.309982174688057,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171019T123347.nwb",
+        "n_units": 62,
+        "n_ctrl": 226,
+        "n_stim": 121,
+        "lda_ctrl": 0.8320772946859905,
+        "lda_stim": 0.8009999999999999,
+        "lda_diff": -0.03107729468599052,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171020T124659.nwb",
+        "n_units": 63,
+        "n_ctrl": 311,
+        "n_stim": 134,
+        "lda_ctrl": 0.8102406554019457,
+        "lda_stim": 0.6205128205128204,
+        "lda_diff": -0.18972783488912526,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170610T122530.nwb",
+        "n_units": 63,
+        "n_ctrl": 282,
+        "n_stim": 86,
+        "lda_ctrl": 0.8793233082706766,
+        "lda_stim": 0.826797385620915,
+        "lda_diff": -0.052525922649761636,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170611T124136.nwb",
+        "n_units": 60,
+        "n_ctrl": 273,
+        "n_stim": 84,
+        "lda_ctrl": 0.8240404040404039,
+        "lda_stim": 0.6764705882352942,
+        "lda_diff": -0.14756981580510975,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170612T115219.nwb",
+        "n_units": 46,
+        "n_ctrl": 305,
+        "n_stim": 93,
+        "lda_ctrl": 0.9213114754098362,
+        "lda_stim": 0.8941520467836257,
+        "lda_diff": -0.027159428626210458,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170613T123812.nwb",
+        "n_units": 40,
+        "n_ctrl": 341,
+        "n_stim": 103,
+        "lda_ctrl": 0.8620204603580562,
+        "lda_stim": 0.6976190476190476,
+        "lda_diff": -0.16440141273900866,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170614T094441.nwb",
+        "n_units": 35,
+        "n_ctrl": 261,
+        "n_stim": 81,
+        "lda_ctrl": 0.9004354136429609,
+        "lda_stim": 0.7404411764705883,
+        "lda_diff": -0.1599942371723726,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170602T114550.nwb",
+        "n_units": 52,
+        "n_ctrl": 365,
+        "n_stim": 114,
+        "lda_ctrl": 0.9315068493150684,
+        "lda_stim": 0.9387351778656126,
+        "lda_diff": 0.007228328550544116,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170603T153540.nwb",
+        "n_units": 67,
+        "n_ctrl": 334,
+        "n_stim": 98,
+        "lda_ctrl": 0.9042514699231117,
+        "lda_stim": 0.7263157894736842,
+        "lda_diff": -0.17793568044942742,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170604T150059.nwb",
+        "n_units": 67,
+        "n_ctrl": 296,
+        "n_stim": 107,
+        "lda_ctrl": 0.9323728813559322,
+        "lda_stim": 0.8056277056277056,
+        "lda_diff": -0.12674517572822663,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170605T123139.nwb",
+        "n_units": 58,
+        "n_ctrl": 243,
+        "n_stim": 71,
+        "lda_ctrl": 0.8435374149659864,
+        "lda_stim": 0.5809523809523809,
+        "lda_diff": -0.26258503401360556,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170606T094050.nwb",
+        "n_units": 37,
+        "n_ctrl": 258,
+        "n_stim": 80,
+        "lda_ctrl": 0.8526395173453996,
+        "lda_stim": 0.6875,
+        "lda_diff": -0.16513951734539956,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170607T130355.nwb",
+        "n_units": 27,
+        "n_ctrl": 225,
+        "n_stim": 87,
+        "lda_ctrl": 0.9111111111111111,
+        "lda_stim": 0.8732026143790849,
+        "lda_diff": -0.03790849673202623,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170602T095359.nwb",
+        "n_units": 34,
+        "n_ctrl": 220,
+        "n_stim": 49,
+        "lda_ctrl": 0.8090909090909092,
+        "lda_stim": 0.7155555555555556,
+        "lda_diff": -0.09353535353535358,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170603T122807.nwb",
+        "n_units": 51,
+        "n_ctrl": 323,
+        "n_stim": 78,
+        "lda_ctrl": 0.9102403846153846,
+        "lda_stim": 0.7566666666666666,
+        "lda_diff": -0.153573717948718,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170604T121032.nwb",
+        "n_units": 27,
+        "n_ctrl": 222,
+        "n_stim": 38,
+        "lda_ctrl": 0.8465656565656566,
+        "lda_stim": 0.4428571428571429,
+        "lda_diff": -0.40370851370851374,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170605T093327.nwb",
+        "n_units": 32,
+        "n_ctrl": 169,
+        "n_stim": 28,
+        "lda_ctrl": 0.8992869875222815,
+        "lda_stim": 0.7266666666666668,
+        "lda_diff": -0.17262032085561474,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170607T094337.nwb",
+        "n_units": 33,
+        "n_ctrl": 217,
+        "n_stim": 59,
+        "lda_ctrl": 0.6911205073995772,
+        "lda_stim": 0.8,
+        "lda_diff": 0.10887949260042284,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314746_sub-anm00314746_ses-20151020T093604.nwb",
+        "n_units": 23,
+        "n_ctrl": 213,
+        "n_stim": 63,
+        "lda_ctrl": 0.9059800664451826,
+        "lda_stim": 0.8435897435897438,
+        "lda_diff": -0.06239032285543877,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314746_sub-anm00314746_ses-20151021T112541.nwb",
+        "n_units": 19,
+        "n_ctrl": 191,
+        "n_stim": 55,
+        "lda_ctrl": 0.9055330634278003,
+        "lda_stim": 0.8363636363636363,
+        "lda_diff": -0.06916942706416396,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314746_sub-anm00314746_ses-20151022T151738.nwb",
+        "n_units": 21,
+        "n_ctrl": 202,
+        "n_stim": 56,
+        "lda_ctrl": 0.7325609756097561,
+        "lda_stim": 0.6257575757575757,
+        "lda_diff": -0.10680339985218035,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314756_sub-anm00314756_ses-20151020T194211.nwb",
+        "n_units": 20,
+        "n_ctrl": 163,
+        "n_stim": 46,
+        "lda_ctrl": 0.8892045454545455,
+        "lda_stim": 0.9155555555555555,
+        "lda_diff": 0.02635101010100993,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314757_sub-anm00314757_ses-20151020T173731.nwb",
+        "n_units": 13,
+        "n_ctrl": 192,
+        "n_stim": 54,
+        "lda_ctrl": 0.7290148448043186,
+        "lda_stim": 0.78,
+        "lda_diff": 0.050985155195681475,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151020T104930.nwb",
+        "n_units": 24,
+        "n_ctrl": 199,
+        "n_stim": 63,
+        "lda_ctrl": 0.8344871794871797,
+        "lda_stim": 0.8717948717948719,
+        "lda_diff": 0.037307692307692264,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151021T101014.nwb",
+        "n_units": 14,
+        "n_ctrl": 227,
+        "n_stim": 68,
+        "lda_ctrl": 0.5772946859903381,
+        "lda_stim": 0.6571428571428571,
+        "lda_diff": 0.07984817115251908,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151022T112047.nwb",
+        "n_units": 10,
+        "n_ctrl": 202,
+        "n_stim": 55,
+        "lda_ctrl": 0.7275609756097561,
+        "lda_stim": 0.8545454545454545,
+        "lda_diff": 0.12698447893569842,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151023T094901.nwb",
+        "n_units": 14,
+        "n_ctrl": 146,
+        "n_stim": 43,
+        "lda_ctrl": 0.8901149425287356,
+        "lda_stim": 0.8805555555555555,
+        "lda_diff": -0.00955938697318004,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151020T155230.nwb",
+        "n_units": 23,
+        "n_ctrl": 242,
+        "n_stim": 74,
+        "lda_ctrl": 0.8842687074829932,
+        "lda_stim": 0.919047619047619,
+        "lda_diff": 0.03477891156462576,
+        "lda_decreased": false
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151021T164427.nwb",
+        "n_units": 39,
+        "n_ctrl": 213,
+        "n_stim": 61,
+        "lda_ctrl": 0.953045404208195,
+        "lda_stim": 0.8346153846153846,
+        "lda_diff": -0.1184300195928103,
+        "lda_decreased": true
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151022T163913.nwb",
+        "n_units": 10,
+        "n_ctrl": 105,
+        "n_stim": 27,
+        "lda_ctrl": 0.8095238095238095,
+        "lda_stim": 0.74,
+        "lda_diff": -0.06952380952380954,
+        "lda_decreased": true
+      }
+    ]
+  },
+  "total_time_sec": 90.45169138908386
+}

@@ -4,9 +4,16 @@ bracket_norm = ||xi(high evidence) - xi(low evidence)||
 
 where xi(q) = mean(x_right) - mean(x_left) within evidence quartile q,
 restricted to the decision window.
+
+LDA accuracy pipeline (frozen per PREREG_lda_vs_bn_v2.md):
+  1. Features: z-scored per-unit/electrode mean rate (caller z-scores)
+  2. Classifier: sklearn LDA, left vs right choice
+  3. CV: stratified 5-fold; mean held-out accuracy
 """
 import numpy as np
 from scipy.stats import spearmanr
+from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
+from sklearn.model_selection import StratifiedKFold
 
 
 def partial_spearman(x, y, z):
@@ -80,6 +87,33 @@ def compute_bracket_norm(activity, choice_binary, evidence, min_per_quartile=5):
         "n_left_low": int(len(left_idx[q_labels[left_idx] == 0])),
         "n_right_high": int(len(right_idx[q_labels[right_idx] == 3])),
     }
+
+
+def compute_lda_accuracy(activity, choice_binary, n_splits=5):
+    """Compute LDA choice-decoding accuracy via stratified 5-fold CV.
+
+    Frozen pipeline per PREREG_lda_vs_bn_v2.md Section 4.
+    Caller must z-score activity beforehand.
+
+    Args:
+        activity: (n_trials, n_features) — z-scored
+        choice_binary: (n_trials,) — 0 or 1
+        n_splits: number of CV folds (default 5)
+
+    Returns:
+        float: mean held-out accuracy, or None if insufficient data.
+    """
+    n_per_class = min((choice_binary == 0).sum(), (choice_binary == 1).sum())
+    if n_per_class < n_splits:
+        return None
+
+    skf = StratifiedKFold(n_splits=n_splits, shuffle=True, random_state=0)
+    accs = []
+    for train_idx, test_idx in skf.split(activity, choice_binary):
+        clf = LinearDiscriminantAnalysis()
+        clf.fit(activity[train_idx], choice_binary[train_idx])
+        accs.append(clf.score(activity[test_idx], choice_binary[test_idx]))
+    return float(np.mean(accs))
 
 
 def aggregate_region_metrics(region_metrics):

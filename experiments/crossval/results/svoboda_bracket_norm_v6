@@ -1,0 +1,3056 @@
+{
+  "timestamp": "2026-07-28T04:59:18.284137+00:00",
+  "analysis": "Svoboda ALM bracket_norm v6 \u2014 fixed alignment",
+  "purpose": "Recompute photoinhibition BN at decision-period windows; compare to pre-stimulus v5 baseline",
+  "dataset": "Svoboda ALM (DANDI 000007/000009)",
+  "normalization": "z-score per neuron",
+  "windows_tested": [
+    [
+      "v5_original__start_time_0.0_0.3",
+      "start_time",
+      0.0,
+      0.3
+    ],
+    [
+      "late_delay__pole_in_time_2.5_3.0",
+      "pole_in_time",
+      2.5,
+      3.0
+    ],
+    [
+      "response__stop_time_minus2_0.5_1.0",
+      "stop_time_minus_2s",
+      0.5,
+      1.0
+    ]
+  ],
+  "n_sessions_processed": 51,
+  "n_skipped": 176,
+  "regions_seen": {
+    "ALM": 94,
+    "Thalamus": 43,
+    "SNr": 11
+  },
+  "window_summaries": {
+    "v5_original__start_time_0.0_0.3": {
+      "align": "start_time",
+      "window": [
+        0.0,
+        0.3
+      ],
+      "control": {
+        "n": 48,
+        "mean": 2.083173385510842,
+        "std": 0.649623354363282
+      },
+      "photostim": {
+        "n": 32,
+        "mean": 3.5338499322533607,
+        "std": 0.9947134078194162
+      },
+      "pct_change_stim_vs_ctrl": 69.63782068417602,
+      "wilcoxon": {
+        "n_pairs": 32,
+        "W": 0.0,
+        "p": 4.656612873077393e-10,
+        "cohen_d": 1.7773652054962574,
+        "n_ctrl_higher": 0,
+        "n_stim_higher": 32
+      },
+      "bn_sqrt_n_paired": {
+        "ctrl_mean": 0.34034817756040925,
+        "stim_mean": 0.5695527305113656,
+        "pct_change": 67.34413993160702
+      }
+    },
+    "late_delay__pole_in_time_2.5_3.0": {
+      "align": "pole_in_time",
+      "window": [
+        2.5,
+        3.0
+      ],
+      "control": {
+        "n": 48,
+        "mean": 3.2897403091192245,
+        "std": 1.0558707256779167
+      },
+      "photostim": {
+        "n": 32,
+        "mean": 4.3418740555644035,
+        "std": 1.0991642900082457
+      },
+      "pct_change_stim_vs_ctrl": 31.982273601616626,
+      "wilcoxon": {
+        "n_pairs": 32,
+        "W": 49.0,
+        "p": 1.2635253369808197e-05,
+        "cohen_d": 0.9372434938002708,
+        "n_ctrl_higher": 5,
+        "n_stim_higher": 27
+      },
+      "bn_sqrt_n_paired": {
+        "ctrl_mean": 0.5521319104063769,
+        "stim_mean": 0.6938164262416298,
+        "pct_change": 25.661352507405535
+      }
+    },
+    "response__stop_time_minus2_0.5_1.0": {
+      "align": "stop_time_minus_2s",
+      "window": [
+        0.5,
+        1.0
+      ],
+      "control": {
+        "n": 48,
+        "mean": 3.540491575996081,
+        "std": 1.0673736183307247
+      },
+      "photostim": {
+        "n": 32,
+        "mean": 4.820042196661234,
+        "std": 1.4719156017266075
+      },
+      "pct_change_stim_vs_ctrl": 36.140479173578164,
+      "wilcoxon": {
+        "n_pairs": 32,
+        "W": 42.0,
+        "p": 5.245208740234375e-06,
+        "cohen_d": 1.1147311916859421,
+        "n_ctrl_higher": 6,
+        "n_stim_higher": 26
+      },
+      "bn_sqrt_n_paired": {
+        "ctrl_mean": 0.5940883222351623,
+        "stim_mean": 0.7637802695394111,
+        "pct_change": 28.563420783261662
+      }
+    }
+  },
+  "per_window_paired": {
+    "v5_original__start_time_0.0_0.3": [
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171025T114022.nwb",
+        "control": 2.2957353591918945,
+        "photostim": 4.104182243347168,
+        "diff": -1.8084468841552734,
+        "bn_sqrt_n_ctrl": 0.35423965654973566,
+        "bn_sqrt_n_stim": 0.6332890690034015
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171026T150956.nwb",
+        "control": 1.825748324394226,
+        "photostim": 2.3919172286987305,
+        "diff": -0.5661689043045044,
+        "bn_sqrt_n_ctrl": 0.3513654288538382,
+        "bn_sqrt_n_stim": 0.4603246852895052
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171027T115804.nwb",
+        "control": 2.5503172874450684,
+        "photostim": 3.1273741722106934,
+        "diff": -0.577056884765625,
+        "bn_sqrt_n_ctrl": 0.38891974022989934,
+        "bn_sqrt_n_stim": 0.47692009015724374
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171028T165746.nwb",
+        "control": 2.7172391414642334,
+        "photostim": 2.8608405590057373,
+        "diff": -0.1436014175415039,
+        "bn_sqrt_n_ctrl": 0.42963323171937257,
+        "bn_sqrt_n_stim": 0.45233860945237303
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170610T135720.nwb",
+        "control": 3.5984714031219482,
+        "photostim": 4.792316436767578,
+        "diff": -1.1938450336456299,
+        "bn_sqrt_n_ctrl": 0.44980892539024353,
+        "bn_sqrt_n_stim": 0.5990395545959473
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170612T125622.nwb",
+        "control": 2.1900148391723633,
+        "photostim": 4.820566177368164,
+        "diff": -2.630551338195801,
+        "bn_sqrt_n_ctrl": 0.38714358591948606,
+        "bn_sqrt_n_stim": 0.8521637582938855
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170614T111143.nwb",
+        "control": 1.802164912223816,
+        "photostim": 2.613369941711426,
+        "diff": -0.8112050294876099,
+        "bn_sqrt_n_ctrl": 0.28857734024670656,
+        "bn_sqrt_n_stim": 0.4184741039759588
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171017T114425.nwb",
+        "control": 2.5980937480926514,
+        "photostim": 4.339841365814209,
+        "diff": -1.7417476177215576,
+        "bn_sqrt_n_ctrl": 0.3568756224295698,
+        "bn_sqrt_n_stim": 0.5961230574560886
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171018T123550.nwb",
+        "control": 2.5868778228759766,
+        "photostim": 6.047666549682617,
+        "diff": -3.4607887268066406,
+        "bn_sqrt_n_ctrl": 0.3160374262384066,
+        "bn_sqrt_n_stim": 0.7388400620269389
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171019T123347.nwb",
+        "control": 3.048422336578369,
+        "photostim": 3.5286998748779297,
+        "diff": -0.48027753829956055,
+        "bn_sqrt_n_ctrl": 0.3871500238956703,
+        "bn_sqrt_n_stim": 0.4481453322550534
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171020T124659.nwb",
+        "control": 1.451941967010498,
+        "photostim": 3.0492660999298096,
+        "diff": -1.5973241329193115,
+        "bn_sqrt_n_ctrl": 0.18292749346703455,
+        "bn_sqrt_n_stim": 0.38417141817495737
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170610T122530.nwb",
+        "control": 2.3652126789093018,
+        "photostim": 4.376193523406982,
+        "diff": -2.0109808444976807,
+        "bn_sqrt_n_ctrl": 0.2979887879128989,
+        "bn_sqrt_n_stim": 0.5513485596203045
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170611T124136.nwb",
+        "control": 2.4739608764648438,
+        "photostim": 4.59823751449585,
+        "diff": -2.124276638031006,
+        "bn_sqrt_n_ctrl": 0.31938697579056813,
+        "bn_sqrt_n_stim": 0.5936299105182871
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170612T115219.nwb",
+        "control": 1.8901149034500122,
+        "photostim": 4.652630805969238,
+        "diff": -2.762515902519226,
+        "bn_sqrt_n_ctrl": 0.27868223872219433,
+        "bn_sqrt_n_stim": 0.6859929872986401
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170613T123812.nwb",
+        "control": 1.860676884651184,
+        "photostim": 2.669957160949707,
+        "diff": -0.809280276298523,
+        "bn_sqrt_n_ctrl": 0.29419884725620676,
+        "bn_sqrt_n_stim": 0.4221572941838924
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170614T094441.nwb",
+        "control": 2.0508666038513184,
+        "photostim": 2.5607168674468994,
+        "diff": -0.509850263595581,
+        "bn_sqrt_n_ctrl": 0.34665972722511296,
+        "bn_sqrt_n_stim": 0.4328401511355652
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170602T114550.nwb",
+        "control": 2.1983232498168945,
+        "photostim": 2.785468101501465,
+        "diff": -0.5871448516845703,
+        "bn_sqrt_n_ctrl": 0.3048525845099787,
+        "bn_sqrt_n_stim": 0.38627492562049476
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170603T153540.nwb",
+        "control": 2.2904293537139893,
+        "photostim": 4.543878555297852,
+        "diff": -2.2534492015838623,
+        "bn_sqrt_n_ctrl": 0.27982048148060934,
+        "bn_sqrt_n_stim": 0.5551231183232694
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170604T150059.nwb",
+        "control": 2.040292978286743,
+        "photostim": 3.641047477722168,
+        "diff": -1.6007544994354248,
+        "bn_sqrt_n_ctrl": 0.24926145948136252,
+        "bn_sqrt_n_stim": 0.4448247472282439
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170606T094050.nwb",
+        "control": 2.1553680896759033,
+        "photostim": 4.302491664886475,
+        "diff": -2.1471235752105713,
+        "bn_sqrt_n_ctrl": 0.354340331213001,
+        "bn_sqrt_n_stim": 0.7073252725970771
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170607T130355.nwb",
+        "control": 1.543884515762329,
+        "photostim": 3.29555082321167,
+        "diff": -1.7516663074493408,
+        "bn_sqrt_n_ctrl": 0.2971207135910252,
+        "bn_sqrt_n_stim": 0.6342290516364502
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170602T095359.nwb",
+        "control": 2.104180097579956,
+        "photostim": 3.241347551345825,
+        "diff": -1.1371674537658691,
+        "bn_sqrt_n_ctrl": 0.36086390961998865,
+        "bn_sqrt_n_stim": 0.5558865190109445
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170603T122807.nwb",
+        "control": 2.2968802452087402,
+        "photostim": 4.2003703117370605,
+        "diff": -1.9034900665283203,
+        "bn_sqrt_n_ctrl": 0.32162756627631706,
+        "bn_sqrt_n_stim": 0.5881694893067928
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170604T121032.nwb",
+        "control": 1.9090259075164795,
+        "photostim": 4.117697238922119,
+        "diff": -2.2086713314056396,
+        "bn_sqrt_n_ctrl": 0.367392207198203,
+        "bn_sqrt_n_stim": 0.7924512031110214
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170607T094337.nwb",
+        "control": 2.1670982837677,
+        "photostim": 3.361280679702759,
+        "diff": -1.1941823959350586,
+        "bn_sqrt_n_ctrl": 0.37724338946389696,
+        "bn_sqrt_n_stim": 0.5851238617318311
+      },
+      {
+        "file": "sub-anm00314746_sub-anm00314746_ses-20151022T151738.nwb",
+        "control": 1.6140626668930054,
+        "photostim": 2.153212308883667,
+        "diff": -0.5391496419906616,
+        "bn_sqrt_n_ctrl": 0.352217349878071,
+        "bn_sqrt_n_stim": 0.46986944727476376
+      },
+      {
+        "file": "sub-anm00314757_sub-anm00314757_ses-20151020T173731.nwb",
+        "control": 1.6267303228378296,
+        "photostim": 2.2733371257781982,
+        "diff": -0.6466068029403687,
+        "bn_sqrt_n_ctrl": 0.4511738146418372,
+        "bn_sqrt_n_stim": 0.6305102748776324
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151020T104930.nwb",
+        "control": 1.385990023612976,
+        "photostim": 3.0287516117095947,
+        "diff": -1.6427615880966187,
+        "bn_sqrt_n_ctrl": 0.28291402886998335,
+        "bn_sqrt_n_stim": 0.618241333860056
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151021T101014.nwb",
+        "control": 1.4475314617156982,
+        "photostim": 2.2571754455566406,
+        "diff": -0.8096439838409424,
+        "bn_sqrt_n_ctrl": 0.38686905616544454,
+        "bn_sqrt_n_stim": 0.6032555127936976
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151023T094901.nwb",
+        "control": 1.7676748037338257,
+        "photostim": 3.0924839973449707,
+        "diff": -1.324809193611145,
+        "bn_sqrt_n_ctrl": 0.4724309633432033,
+        "bn_sqrt_n_stim": 0.8265011137247154
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151020T155230.nwb",
+        "control": 1.1841845512390137,
+        "photostim": 1.6626346111297607,
+        "diff": -0.47845005989074707,
+        "bn_sqrt_n_ctrl": 0.24691954783704298,
+        "bn_sqrt_n_stim": 0.3466832817307344
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151021T164427.nwb",
+        "control": 2.22633695602417,
+        "photostim": 4.59269380569458,
+        "diff": -2.36635684967041,
+        "bn_sqrt_n_ctrl": 0.35649922651618776,
+        "bn_sqrt_n_stim": 0.7354195800979326
+      }
+    ],
+    "late_delay__pole_in_time_2.5_3.0": [
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171025T114022.nwb",
+        "control": 5.022420883178711,
+        "photostim": 3.97745418548584,
+        "diff": 1.044966697692871,
+        "bn_sqrt_n_ctrl": 0.7749763671940434,
+        "bn_sqrt_n_stim": 0.6137345051412088
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171026T150956.nwb",
+        "control": 2.7399845123291016,
+        "photostim": 3.228034019470215,
+        "diff": -0.4880495071411133,
+        "bn_sqrt_n_ctrl": 0.5273102652562041,
+        "bn_sqrt_n_stim": 0.6212354366981327
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171027T115804.nwb",
+        "control": 3.9704110622406006,
+        "photostim": 4.741384029388428,
+        "diff": -0.7709729671478271,
+        "bn_sqrt_n_ctrl": 0.6054820106244498,
+        "bn_sqrt_n_stim": 0.7230542858795797
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171028T165746.nwb",
+        "control": 5.024686813354492,
+        "photostim": 5.253711223602295,
+        "diff": -0.22902441024780273,
+        "bn_sqrt_n_ctrl": 0.7944727429606776,
+        "bn_sqrt_n_stim": 0.8306846817686708
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170610T135720.nwb",
+        "control": 4.814888954162598,
+        "photostim": 6.230814456939697,
+        "diff": -1.4159255027770996,
+        "bn_sqrt_n_ctrl": 0.6018611192703247,
+        "bn_sqrt_n_stim": 0.7788518071174622
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170612T125622.nwb",
+        "control": 4.147908687591553,
+        "photostim": 4.199697971343994,
+        "diff": -0.051789283752441406,
+        "bn_sqrt_n_ctrl": 0.7332535901846449,
+        "bn_sqrt_n_stim": 0.7424087286181813
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170614T111143.nwb",
+        "control": 1.6994259357452393,
+        "photostim": 4.386403560638428,
+        "diff": -2.6869776248931885,
+        "bn_sqrt_n_ctrl": 0.2721259376193678,
+        "bn_sqrt_n_stim": 0.702386704009092
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171017T114425.nwb",
+        "control": 4.075450897216797,
+        "photostim": 5.6575026512146,
+        "diff": -1.5820517539978027,
+        "bn_sqrt_n_ctrl": 0.5598062335868899,
+        "bn_sqrt_n_stim": 0.7771177547120407
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171018T123550.nwb",
+        "control": 4.025251865386963,
+        "photostim": 5.899825096130371,
+        "diff": -1.8745732307434082,
+        "bn_sqrt_n_ctrl": 0.49176278378850635,
+        "bn_sqrt_n_stim": 0.7207783537936324
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171019T123347.nwb",
+        "control": 4.546341419219971,
+        "photostim": 4.1595988273620605,
+        "diff": 0.38674259185791016,
+        "bn_sqrt_n_ctrl": 0.5773859376271626,
+        "bn_sqrt_n_stim": 0.5282695793448252
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171020T124659.nwb",
+        "control": 3.566626787185669,
+        "photostim": 4.254848957061768,
+        "diff": -0.6882221698760986,
+        "bn_sqrt_n_ctrl": 0.44935273801307485,
+        "bn_sqrt_n_stim": 0.536060581263237
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170610T122530.nwb",
+        "control": 4.547117233276367,
+        "photostim": 4.999382019042969,
+        "diff": -0.45226478576660156,
+        "bn_sqrt_n_ctrl": 0.5728829229288258,
+        "bn_sqrt_n_stim": 0.6298629300664607
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170611T124136.nwb",
+        "control": 4.133014678955078,
+        "photostim": 5.432684898376465,
+        "diff": -1.2996702194213867,
+        "bn_sqrt_n_ctrl": 0.5335699007074604,
+        "bn_sqrt_n_stim": 0.701356604553486
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170612T115219.nwb",
+        "control": 3.535767078399658,
+        "photostim": 4.760540962219238,
+        "diff": -1.22477388381958,
+        "bn_sqrt_n_ctrl": 0.5213204145473311,
+        "bn_sqrt_n_stim": 0.7019034718251207
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170613T123812.nwb",
+        "control": 3.2028236389160156,
+        "photostim": 2.949446439743042,
+        "diff": 0.25337719917297363,
+        "bn_sqrt_n_ctrl": 0.5064108821401656,
+        "bn_sqrt_n_stim": 0.46634842931312914
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170614T094441.nwb",
+        "control": 4.067363262176514,
+        "photostim": 5.55037260055542,
+        "diff": -1.4830093383789062,
+        "bn_sqrt_n_ctrl": 0.6875098733109879,
+        "bn_sqrt_n_stim": 0.9381842037375988
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170602T114550.nwb",
+        "control": 4.435994625091553,
+        "photostim": 5.069752216339111,
+        "diff": -0.6337575912475586,
+        "bn_sqrt_n_ctrl": 0.6151617722480865,
+        "bn_sqrt_n_stim": 0.7030481373041488
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170603T153540.nwb",
+        "control": 4.04133939743042,
+        "photostim": 4.997371196746826,
+        "diff": -0.9560317993164062,
+        "bn_sqrt_n_ctrl": 0.4937281886393197,
+        "bn_sqrt_n_stim": 0.6105260623487638
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170604T150059.nwb",
+        "control": 3.339372158050537,
+        "photostim": 4.984866142272949,
+        "diff": -1.645493984222412,
+        "bn_sqrt_n_ctrl": 0.40796924104794996,
+        "bn_sqrt_n_stim": 0.6089983267920449
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170606T094050.nwb",
+        "control": 3.0221598148345947,
+        "photostim": 3.7250635623931885,
+        "diff": -0.7029037475585938,
+        "bn_sqrt_n_ctrl": 0.4968400130337535,
+        "bn_sqrt_n_stim": 0.6123966773055268
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170607T130355.nwb",
+        "control": 2.364816427230835,
+        "photostim": 4.549401760101318,
+        "diff": -2.1845853328704834,
+        "bn_sqrt_n_ctrl": 0.4551091336152572,
+        "bn_sqrt_n_stim": 0.8755327769487511
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170602T095359.nwb",
+        "control": 3.331665277481079,
+        "photostim": 3.8066046237945557,
+        "diff": -0.47493934631347656,
+        "bn_sqrt_n_ctrl": 0.5713758812564291,
+        "bn_sqrt_n_stim": 0.6528273071776984
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170603T122807.nwb",
+        "control": 3.504377603530884,
+        "photostim": 5.694428443908691,
+        "diff": -2.1900508403778076,
+        "bn_sqrt_n_ctrl": 0.4907110165138101,
+        "bn_sqrt_n_stim": 0.7973794739927951
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170604T121032.nwb",
+        "control": 2.960376262664795,
+        "photostim": 5.455354690551758,
+        "diff": -2.494978427886963,
+        "bn_sqrt_n_ctrl": 0.5697246773840325,
+        "bn_sqrt_n_stim": 1.0498834997049815
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170607T094337.nwb",
+        "control": 3.0130774974823,
+        "photostim": 3.4686238765716553,
+        "diff": -0.45554637908935547,
+        "bn_sqrt_n_ctrl": 0.5245094679745788,
+        "bn_sqrt_n_stim": 0.6038099138255595
+      },
+      {
+        "file": "sub-anm00314746_sub-anm00314746_ses-20151022T151738.nwb",
+        "control": 2.652127981185913,
+        "photostim": 3.316533088684082,
+        "diff": -0.664405107498169,
+        "bn_sqrt_n_ctrl": 0.5787417726902316,
+        "bn_sqrt_n_stim": 0.7237268535104998
+      },
+      {
+        "file": "sub-anm00314757_sub-anm00314757_ses-20151020T173731.nwb",
+        "control": 1.5332751274108887,
+        "photostim": 2.3350183963775635,
+        "diff": -0.8017432689666748,
+        "bn_sqrt_n_ctrl": 0.4252540070210416,
+        "bn_sqrt_n_stim": 0.6476175813300772
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151020T104930.nwb",
+        "control": 1.843265414237976,
+        "photostim": 4.0764594078063965,
+        "diff": -2.2331939935684204,
+        "bn_sqrt_n_ctrl": 0.37625497711690903,
+        "bn_sqrt_n_stim": 0.8321037921911465
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151021T101014.nwb",
+        "control": 2.246474027633667,
+        "photostim": 2.0683374404907227,
+        "diff": 0.17813658714294434,
+        "bn_sqrt_n_ctrl": 0.6003954385493798,
+        "bn_sqrt_n_stim": 0.5527864330395157
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151023T094901.nwb",
+        "control": 1.3294048309326172,
+        "photostim": 1.8145277500152588,
+        "diff": -0.4851229190826416,
+        "bn_sqrt_n_ctrl": 0.3552983861194278,
+        "bn_sqrt_n_stim": 0.4849529399536352
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151020T155230.nwb",
+        "control": 3.106482982635498,
+        "photostim": 3.5121099948883057,
+        "diff": -0.4056270122528076,
+        "bn_sqrt_n_ctrl": 0.6477464789025149,
+        "bn_sqrt_n_stim": 0.732325557688131
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151021T164427.nwb",
+        "control": 5.307729721069336,
+        "photostim": 4.383815288543701,
+        "diff": 0.9239144325256348,
+        "bn_sqrt_n_ctrl": 0.8499169611312228,
+        "bn_sqrt_n_stim": 0.7019722487770182
+      }
+    ],
+    "response__stop_time_minus2_0.5_1.0": [
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171025T114022.nwb",
+        "control": 4.300934791564941,
+        "photostim": 5.135956764221191,
+        "diff": -0.83502197265625,
+        "bn_sqrt_n_ctrl": 0.663648646306982,
+        "bn_sqrt_n_stim": 0.7924953339797957
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171026T150956.nwb",
+        "control": 2.859052896499634,
+        "photostim": 3.574960470199585,
+        "diff": -0.7159075736999512,
+        "bn_sqrt_n_ctrl": 0.5502249864738142,
+        "bn_sqrt_n_stim": 0.6880014632706671
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171027T115804.nwb",
+        "control": 4.327080726623535,
+        "photostim": 3.3996033668518066,
+        "diff": 0.9274773597717285,
+        "bn_sqrt_n_ctrl": 0.6598736245238573,
+        "bn_sqrt_n_stim": 0.5184346531428099
+      },
+      {
+        "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171028T165746.nwb",
+        "control": 4.436974048614502,
+        "photostim": 5.8644256591796875,
+        "diff": -1.4274516105651855,
+        "bn_sqrt_n_ctrl": 0.7015471956340243,
+        "bn_sqrt_n_stim": 0.9272471125871073
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170610T135720.nwb",
+        "control": 5.739478588104248,
+        "photostim": 7.829908847808838,
+        "diff": -2.09043025970459,
+        "bn_sqrt_n_ctrl": 0.717434823513031,
+        "bn_sqrt_n_stim": 0.9787386059761047
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170612T125622.nwb",
+        "control": 4.026719093322754,
+        "photostim": 5.44716739654541,
+        "diff": -1.4204483032226562,
+        "bn_sqrt_n_ctrl": 0.7118300942054664,
+        "bn_sqrt_n_stim": 0.9629322510888827
+      },
+      {
+        "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170614T111143.nwb",
+        "control": 2.217653751373291,
+        "photostim": 4.880187511444092,
+        "diff": -2.662533760070801,
+        "bn_sqrt_n_ctrl": 0.3551088009863308,
+        "bn_sqrt_n_stim": 0.7814554164301849
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171017T114425.nwb",
+        "control": 3.9359028339385986,
+        "photostim": 4.9059977531433105,
+        "diff": -0.9700949192047119,
+        "bn_sqrt_n_ctrl": 0.5406378329170493,
+        "bn_sqrt_n_stim": 0.6738906181027664
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171018T123550.nwb",
+        "control": 3.7876458168029785,
+        "photostim": 5.897584915161133,
+        "diff": -2.1099390983581543,
+        "bn_sqrt_n_ctrl": 0.46273458485730373,
+        "bn_sqrt_n_stim": 0.7205046721293631
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171019T123347.nwb",
+        "control": 4.713884353637695,
+        "photostim": 3.741396903991699,
+        "diff": 0.9724874496459961,
+        "bn_sqrt_n_ctrl": 0.5986639115761982,
+        "bn_sqrt_n_stim": 0.47515788196506537
+      },
+      {
+        "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171020T124659.nwb",
+        "control": 3.4092695713043213,
+        "photostim": 3.923048257827759,
+        "diff": -0.5137786865234375,
+        "bn_sqrt_n_ctrl": 0.4295275922881439,
+        "bn_sqrt_n_stim": 0.4942576224532119
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170610T122530.nwb",
+        "control": 4.810934066772461,
+        "photostim": 5.585610389709473,
+        "diff": -0.7746763229370117,
+        "bn_sqrt_n_ctrl": 0.6061207197432639,
+        "bn_sqrt_n_stim": 0.7037207624604683
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170611T124136.nwb",
+        "control": 4.997839450836182,
+        "photostim": 6.699498653411865,
+        "diff": -1.7016592025756836,
+        "bn_sqrt_n_ctrl": 0.6452182986702317,
+        "bn_sqrt_n_stim": 0.8649015570867723
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170612T115219.nwb",
+        "control": 4.923756122589111,
+        "photostim": 4.965174674987793,
+        "diff": -0.04141855239868164,
+        "bn_sqrt_n_ctrl": 0.7259682343441901,
+        "bn_sqrt_n_stim": 0.7320750667309558
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170613T123812.nwb",
+        "control": 2.704785108566284,
+        "photostim": 3.769620418548584,
+        "diff": -1.0648353099822998,
+        "bn_sqrt_n_ctrl": 0.42766407621876323,
+        "bn_sqrt_n_stim": 0.5960293218445382
+      },
+      {
+        "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170614T094441.nwb",
+        "control": 3.300712823867798,
+        "photostim": 5.366952896118164,
+        "diff": -2.066240072250366,
+        "bn_sqrt_n_ctrl": 0.5579222973457693,
+        "bn_sqrt_n_stim": 0.9071806150163602
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170602T114550.nwb",
+        "control": 4.693967342376709,
+        "photostim": 5.161391735076904,
+        "diff": -0.4674243927001953,
+        "bn_sqrt_n_ctrl": 0.6509361514727945,
+        "bn_sqrt_n_stim": 0.7157562520606087
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170603T153540.nwb",
+        "control": 4.778025150299072,
+        "photostim": 6.762218952178955,
+        "diff": -1.9841938018798828,
+        "bn_sqrt_n_ctrl": 0.5837286777324894,
+        "bn_sqrt_n_stim": 0.8261365320033794
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170604T150059.nwb",
+        "control": 4.9222211837768555,
+        "photostim": 6.946863651275635,
+        "diff": -2.0246424674987793,
+        "bn_sqrt_n_ctrl": 0.6013450270208534,
+        "bn_sqrt_n_stim": 0.848694472295358
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170606T094050.nwb",
+        "control": 3.6421732902526855,
+        "photostim": 5.482919692993164,
+        "diff": -1.8407464027404785,
+        "bn_sqrt_n_ctrl": 0.5987696005081626,
+        "bn_sqrt_n_stim": 0.9013864450046767
+      },
+      {
+        "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170607T130355.nwb",
+        "control": 2.6965928077697754,
+        "photostim": 3.5043628215789795,
+        "diff": -0.8077700138092041,
+        "bn_sqrt_n_ctrl": 0.5189595278202295,
+        "bn_sqrt_n_stim": 0.6744149394589134
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170602T095359.nwb",
+        "control": 3.7021121978759766,
+        "photostim": 4.160216331481934,
+        "diff": -0.45810413360595703,
+        "bn_sqrt_n_ctrl": 0.6349070039745537,
+        "bn_sqrt_n_stim": 0.7134712147359101
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170603T122807.nwb",
+        "control": 4.284182071685791,
+        "photostim": 6.819953441619873,
+        "diff": -2.535771369934082,
+        "bn_sqrt_n_ctrl": 0.5999054831331472,
+        "bn_sqrt_n_stim": 0.954984497829859
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170604T121032.nwb",
+        "control": 3.0725913047790527,
+        "photostim": 4.44890022277832,
+        "diff": -1.3763089179992676,
+        "bn_sqrt_n_ctrl": 0.5913204723079631,
+        "bn_sqrt_n_stim": 0.8561912470729497
+      },
+      {
+        "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170607T094337.nwb",
+        "control": 3.19498872756958,
+        "photostim": 5.543251037597656,
+        "diff": -2.348262310028076,
+        "bn_sqrt_n_ctrl": 0.5561761485001901,
+        "bn_sqrt_n_stim": 0.9649561469989899
+      },
+      {
+        "file": "sub-anm00314746_sub-anm00314746_ses-20151022T151738.nwb",
+        "control": 2.3337841033935547,
+        "photostim": 4.2954630851745605,
+        "diff": -1.9616789817810059,
+        "bn_sqrt_n_ctrl": 0.5092734433088386,
+        "bn_sqrt_n_stim": 0.9373468920333795
+      },
+      {
+        "file": "sub-anm00314757_sub-anm00314757_ses-20151020T173731.nwb",
+        "control": 2.3950436115264893,
+        "photostim": 2.110616683959961,
+        "diff": 0.2844269275665283,
+        "bn_sqrt_n_ctrl": 0.6642655806408625,
+        "bn_sqrt_n_stim": 0.5853797443744164
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151020T104930.nwb",
+        "control": 2.44018292427063,
+        "photostim": 3.987061023712158,
+        "diff": -1.5468780994415283,
+        "bn_sqrt_n_ctrl": 0.49810025362629745,
+        "bn_sqrt_n_stim": 0.8138554234527942
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151021T101014.nwb",
+        "control": 2.2269694805145264,
+        "photostim": 2.153128147125244,
+        "diff": 0.07384133338928223,
+        "bn_sqrt_n_ctrl": 0.5951826290633789,
+        "bn_sqrt_n_stim": 0.57544770259729
+      },
+      {
+        "file": "sub-anm00314758_sub-anm00314758_ses-20151023T094901.nwb",
+        "control": 2.023298978805542,
+        "photostim": 1.8488346338272095,
+        "diff": 0.17446434497833252,
+        "bn_sqrt_n_ctrl": 0.5407493978357092,
+        "bn_sqrt_n_stim": 0.4941218403273624
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151020T155230.nwb",
+        "control": 3.335355758666992,
+        "photostim": 3.2212703227996826,
+        "diff": 0.11408543586730957,
+        "bn_sqrt_n_ctrl": 0.695469751690338,
+        "bn_sqrt_n_stim": 0.67168129387802
+      },
+      {
+        "file": "sub-anm00314760_sub-anm00314760_ses-20151021T164427.nwb",
+        "control": 5.105981826782227,
+        "photostim": 6.807803630828857,
+        "diff": -1.7018218040466309,
+        "bn_sqrt_n_ctrl": 0.8176114432849642,
+        "bn_sqrt_n_stim": 1.090121026872194
+      }
+    ]
+  },
+  "session_results": [
+    {
+      "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180125T191601.nwb",
+      "region": "ALM",
+      "n_units": 20,
+      "n_valid_trials": 273,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 273,
+          "n_control": 226,
+          "n_stim": 47
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 273,
+          "n_control": 226,
+          "n_stim": 47
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 273,
+          "n_control": 226,
+          "n_stim": 47
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180126T122506.nwb",
+      "region": "ALM",
+      "n_units": 22,
+      "n_valid_trials": 213,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 213,
+          "n_control": 183,
+          "n_stim": 30,
+          "bracket_norm_control": 2.374863624572754,
+          "bn_sqrt_n_control": 0.5063226260057926,
+          "rotation_angle_control": 1.5555093695990034
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 213,
+          "n_control": 183,
+          "n_stim": 30,
+          "bracket_norm_control": 2.3573877811431885,
+          "bn_sqrt_n_control": 0.5025967636676908,
+          "rotation_angle_control": 1.408789317777427
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 213,
+          "n_control": 183,
+          "n_stim": 30,
+          "bracket_norm_control": 2.8952057361602783,
+          "bn_sqrt_n_control": 0.6172599369462438,
+          "rotation_angle_control": 1.2640133020752744
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180128T220037.nwb",
+      "region": "ALM",
+      "n_units": 22,
+      "n_valid_trials": 318,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 318,
+          "n_control": 270,
+          "n_stim": 48,
+          "bracket_norm_control": 1.3930197954177856,
+          "bn_sqrt_n_control": 0.2969928182806178,
+          "rotation_angle_control": 1.5931562405166868
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 318,
+          "n_control": 270,
+          "n_stim": 48,
+          "bracket_norm_control": 1.8440148830413818,
+          "bn_sqrt_n_control": 0.3931452940348298,
+          "rotation_angle_control": 1.0639660674705973
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 318,
+          "n_control": 270,
+          "n_stim": 48,
+          "bracket_norm_control": 2.1811811923980713,
+          "bn_sqrt_n_control": 0.46502939272065336,
+          "rotation_angle_control": 1.125153953086135
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180129T160551.nwb",
+      "region": "ALM",
+      "n_units": 44,
+      "n_valid_trials": 196,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 196,
+          "n_control": 177,
+          "n_stim": 19,
+          "bracket_norm_control": 2.3433802127838135,
+          "bn_sqrt_n_control": 0.3532778594066867,
+          "rotation_angle_control": 1.460771253939875
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 196,
+          "n_control": 177,
+          "n_stim": 19,
+          "bracket_norm_control": 3.6357433795928955,
+          "bn_sqrt_n_control": 0.5481089374603781,
+          "rotation_angle_control": 1.2290162636088957
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 196,
+          "n_control": 177,
+          "n_stim": 19,
+          "bracket_norm_control": 2.8759474754333496,
+          "bn_sqrt_n_control": 0.433565395126467,
+          "rotation_angle_control": 1.0263844624101486
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD12_sub-BAYLORCD12_ses-20180130T153224.nwb",
+      "region": "ALM",
+      "n_units": 52,
+      "n_valid_trials": 162,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 162,
+          "n_control": 140,
+          "n_stim": 22,
+          "bracket_norm_control": 4.051384925842285,
+          "bn_sqrt_n_control": 0.5618260033371627,
+          "rotation_angle_control": 1.5968055498366491
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 162,
+          "n_control": 140,
+          "n_stim": 22,
+          "bracket_norm_control": 5.3853254318237305,
+          "bn_sqrt_n_control": 0.746810268442335,
+          "rotation_angle_control": 1.398379219081028
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 162,
+          "n_control": 140,
+          "n_stim": 22,
+          "bracket_norm_control": 5.781726360321045,
+          "bn_sqrt_n_control": 0.8017811866476658,
+          "rotation_angle_control": 1.3340420936806172
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD13_sub-BAYLORCD13_ses-20171212T131814.nwb",
+      "region": "ALM",
+      "n_units": 22,
+      "n_valid_trials": 119,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 119,
+          "n_control": 89,
+          "n_stim": 30,
+          "bracket_norm_control": 3.7271728515625,
+          "bn_sqrt_n_control": 0.7946359219343082,
+          "rotation_angle_control": 1.61365148873114
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 119,
+          "n_control": 89,
+          "n_stim": 30,
+          "bracket_norm_control": 2.937668561935425,
+          "bn_sqrt_n_control": 0.6263130418199885,
+          "rotation_angle_control": 1.4758475543418361
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 119,
+          "n_control": 89,
+          "n_stim": 30,
+          "bracket_norm_control": 4.050330638885498,
+          "bn_sqrt_n_control": 0.8635333936874654,
+          "rotation_angle_control": 1.5371962348072732
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD13_sub-BAYLORCD13_ses-20171213T135007.nwb",
+      "region": "ALM",
+      "n_units": 14,
+      "n_valid_trials": 287,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 287,
+          "n_control": 223,
+          "n_stim": 64,
+          "bracket_norm_control": 1.0648289918899536,
+          "bn_sqrt_n_control": 0.2845875187968639,
+          "rotation_angle_control": 1.734803993099735
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 287,
+          "n_control": 223,
+          "n_stim": 64,
+          "bracket_norm_control": 1.5321708917617798,
+          "bn_sqrt_n_control": 0.40948989535432,
+          "rotation_angle_control": 1.232120398761678
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 287,
+          "n_control": 223,
+          "n_stim": 64,
+          "bracket_norm_control": 1.4018499851226807,
+          "bn_sqrt_n_control": 0.3746601679988013,
+          "rotation_angle_control": 1.3869867865667733
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD13_sub-BAYLORCD13_ses-20171214T103426.nwb",
+      "region": "ALM",
+      "n_units": 19,
+      "n_valid_trials": 294,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 294,
+          "n_control": 230,
+          "n_stim": 64,
+          "bracket_norm_control": 1.106324315071106,
+          "bn_sqrt_n_control": 0.2538082046408843,
+          "rotation_angle_control": 1.2259331120715327
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 294,
+          "n_control": 230,
+          "n_stim": 64,
+          "bracket_norm_control": 2.150179624557495,
+          "bn_sqrt_n_control": 0.49328503652138667,
+          "rotation_angle_control": 1.0882489894724021
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 294,
+          "n_control": 230,
+          "n_stim": 64,
+          "bracket_norm_control": 2.4684736728668213,
+          "bn_sqrt_n_control": 0.5663066992009027,
+          "rotation_angle_control": 1.2618275526860776
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171024T112103.nwb",
+      "region": "ALM",
+      "n_units": 43,
+      "n_valid_trials": 235,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 235,
+          "n_control": 166,
+          "n_stim": 69,
+          "bracket_norm_control": 2.5438733100891113,
+          "bn_sqrt_n_control": 0.3879370428958602,
+          "rotation_angle_control": 1.5450090192082964
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 235,
+          "n_control": 166,
+          "n_stim": 69,
+          "bracket_norm_control": 3.641443967819214,
+          "bn_sqrt_n_control": 0.5553149990387174,
+          "rotation_angle_control": 0.985770039448568
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 235,
+          "n_control": 166,
+          "n_stim": 69,
+          "bracket_norm_control": 4.124098300933838,
+          "bn_sqrt_n_control": 0.6289190948035344,
+          "rotation_angle_control": 1.0686459524974237
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171025T114022.nwb",
+      "region": "ALM",
+      "n_units": 42,
+      "n_valid_trials": 278,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 278,
+          "n_control": 194,
+          "n_stim": 84,
+          "bracket_norm_control": 2.2957353591918945,
+          "bn_sqrt_n_control": 0.35423965654973566,
+          "rotation_angle_control": 1.581183764746275,
+          "bracket_norm_photostim": 4.104182243347168,
+          "bn_sqrt_n_photostim": 0.6332890690034015,
+          "rotation_angle_photostim": 1.601506965445415
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 278,
+          "n_control": 194,
+          "n_stim": 84,
+          "bracket_norm_control": 5.022420883178711,
+          "bn_sqrt_n_control": 0.7749763671940434,
+          "rotation_angle_control": 1.391824881580157,
+          "bracket_norm_photostim": 3.97745418548584,
+          "bn_sqrt_n_photostim": 0.6137345051412088,
+          "rotation_angle_photostim": 1.2432838021989512
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 278,
+          "n_control": 194,
+          "n_stim": 84,
+          "bracket_norm_control": 4.300934791564941,
+          "bn_sqrt_n_control": 0.663648646306982,
+          "rotation_angle_control": 1.1475285140728386,
+          "bracket_norm_photostim": 5.135956764221191,
+          "bn_sqrt_n_photostim": 0.7924953339797957,
+          "rotation_angle_photostim": 1.4138273139519415
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171026T150956.nwb",
+      "region": "ALM",
+      "n_units": 27,
+      "n_valid_trials": 480,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 480,
+          "n_control": 329,
+          "n_stim": 151,
+          "bracket_norm_control": 1.825748324394226,
+          "bn_sqrt_n_control": 0.3513654288538382,
+          "rotation_angle_control": 1.6675399792844394,
+          "bracket_norm_photostim": 2.3919172286987305,
+          "bn_sqrt_n_photostim": 0.4603246852895052,
+          "rotation_angle_photostim": 1.9288921620182238
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 480,
+          "n_control": 329,
+          "n_stim": 151,
+          "bracket_norm_control": 2.7399845123291016,
+          "bn_sqrt_n_control": 0.5273102652562041,
+          "rotation_angle_control": 0.67357811515035,
+          "bracket_norm_photostim": 3.228034019470215,
+          "bn_sqrt_n_photostim": 0.6212354366981327,
+          "rotation_angle_photostim": 1.1321232481374235
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 480,
+          "n_control": 329,
+          "n_stim": 151,
+          "bracket_norm_control": 2.859052896499634,
+          "bn_sqrt_n_control": 0.5502249864738142,
+          "rotation_angle_control": 0.8865316612114655,
+          "bracket_norm_photostim": 3.574960470199585,
+          "bn_sqrt_n_photostim": 0.6880014632706671,
+          "rotation_angle_photostim": 1.0318171836513914
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171027T115804.nwb",
+      "region": "ALM",
+      "n_units": 43,
+      "n_valid_trials": 345,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 345,
+          "n_control": 237,
+          "n_stim": 108,
+          "bracket_norm_control": 2.5503172874450684,
+          "bn_sqrt_n_control": 0.38891974022989934,
+          "rotation_angle_control": 1.7702847140969642,
+          "bracket_norm_photostim": 3.1273741722106934,
+          "bn_sqrt_n_photostim": 0.47692009015724374,
+          "rotation_angle_photostim": 1.6166260740874698
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 345,
+          "n_control": 237,
+          "n_stim": 108,
+          "bracket_norm_control": 3.9704110622406006,
+          "bn_sqrt_n_control": 0.6054820106244498,
+          "rotation_angle_control": 1.0102398699524908,
+          "bracket_norm_photostim": 4.741384029388428,
+          "bn_sqrt_n_photostim": 0.7230542858795797,
+          "rotation_angle_photostim": 1.3268664182682115
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 345,
+          "n_control": 237,
+          "n_stim": 108,
+          "bracket_norm_control": 4.327080726623535,
+          "bn_sqrt_n_control": 0.6598736245238573,
+          "rotation_angle_control": 1.0767282353073426,
+          "bracket_norm_photostim": 3.3996033668518066,
+          "bn_sqrt_n_photostim": 0.5184346531428099,
+          "rotation_angle_photostim": 0.844840300417126
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD14_sub-BAYLORCD14_ses-20171028T165746.nwb",
+      "region": "ALM",
+      "n_units": 40,
+      "n_valid_trials": 342,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 342,
+          "n_control": 232,
+          "n_stim": 110,
+          "bracket_norm_control": 2.7172391414642334,
+          "bn_sqrt_n_control": 0.42963323171937257,
+          "rotation_angle_control": 1.7290331373375762,
+          "bracket_norm_photostim": 2.8608405590057373,
+          "bn_sqrt_n_photostim": 0.45233860945237303,
+          "rotation_angle_photostim": 1.5248542406123218
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 342,
+          "n_control": 232,
+          "n_stim": 110,
+          "bracket_norm_control": 5.024686813354492,
+          "bn_sqrt_n_control": 0.7944727429606776,
+          "rotation_angle_control": 1.401853257066573,
+          "bracket_norm_photostim": 5.253711223602295,
+          "bn_sqrt_n_photostim": 0.8306846817686708,
+          "rotation_angle_photostim": 1.2618431632025744
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 342,
+          "n_control": 232,
+          "n_stim": 110,
+          "bracket_norm_control": 4.436974048614502,
+          "bn_sqrt_n_control": 0.7015471956340243,
+          "rotation_angle_control": 1.2841142375222487,
+          "bracket_norm_photostim": 5.8644256591796875,
+          "bn_sqrt_n_photostim": 0.9272471125871073,
+          "rotation_angle_photostim": 1.2691852531306376
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170610T135720.nwb",
+      "region": "ALM",
+      "n_units": 64,
+      "n_valid_trials": 307,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 307,
+          "n_control": 236,
+          "n_stim": 71,
+          "bracket_norm_control": 3.5984714031219482,
+          "bn_sqrt_n_control": 0.44980892539024353,
+          "rotation_angle_control": 1.535236197047172,
+          "bracket_norm_photostim": 4.792316436767578,
+          "bn_sqrt_n_photostim": 0.5990395545959473,
+          "rotation_angle_photostim": 1.4629775266553344
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 307,
+          "n_control": 236,
+          "n_stim": 71,
+          "bracket_norm_control": 4.814888954162598,
+          "bn_sqrt_n_control": 0.6018611192703247,
+          "rotation_angle_control": 1.3780046817436482,
+          "bracket_norm_photostim": 6.230814456939697,
+          "bn_sqrt_n_photostim": 0.7788518071174622,
+          "rotation_angle_photostim": 1.476299124356267
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 307,
+          "n_control": 236,
+          "n_stim": 71,
+          "bracket_norm_control": 5.739478588104248,
+          "bn_sqrt_n_control": 0.717434823513031,
+          "rotation_angle_control": 1.4668079419304239,
+          "bracket_norm_photostim": 7.829908847808838,
+          "bn_sqrt_n_photostim": 0.9787386059761047,
+          "rotation_angle_photostim": 1.5511139562062615
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170611T140007.nwb",
+      "region": "ALM",
+      "n_units": 61,
+      "n_valid_trials": 65,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 65,
+          "n_control": 51,
+          "n_stim": 14
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 65,
+          "n_control": 51,
+          "n_stim": 14
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 65,
+          "n_control": 51,
+          "n_stim": 14
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170612T125622.nwb",
+      "region": "ALM",
+      "n_units": 32,
+      "n_valid_trials": 220,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 220,
+          "n_control": 173,
+          "n_stim": 47,
+          "bracket_norm_control": 2.1900148391723633,
+          "bn_sqrt_n_control": 0.38714358591948606,
+          "rotation_angle_control": 1.524529016174916,
+          "bracket_norm_photostim": 4.820566177368164,
+          "bn_sqrt_n_photostim": 0.8521637582938855,
+          "rotation_angle_photostim": 1.6348731602153037
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 220,
+          "n_control": 173,
+          "n_stim": 47,
+          "bracket_norm_control": 4.147908687591553,
+          "bn_sqrt_n_control": 0.7332535901846449,
+          "rotation_angle_control": 1.246522793951897,
+          "bracket_norm_photostim": 4.199697971343994,
+          "bn_sqrt_n_photostim": 0.7424087286181813,
+          "rotation_angle_photostim": 1.3584622635299373
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 220,
+          "n_control": 173,
+          "n_stim": 47,
+          "bracket_norm_control": 4.026719093322754,
+          "bn_sqrt_n_control": 0.7118300942054664,
+          "rotation_angle_control": 1.4202303238131677,
+          "bracket_norm_photostim": 5.44716739654541,
+          "bn_sqrt_n_photostim": 0.9629322510888827,
+          "rotation_angle_photostim": 1.5219441721666214
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD6_sub-BAYLORCD6_ses-20170614T111143.nwb",
+      "region": "ALM",
+      "n_units": 39,
+      "n_valid_trials": 349,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 349,
+          "n_control": 268,
+          "n_stim": 81,
+          "bracket_norm_control": 1.802164912223816,
+          "bn_sqrt_n_control": 0.28857734024670656,
+          "rotation_angle_control": 1.6155835881053673,
+          "bracket_norm_photostim": 2.613369941711426,
+          "bn_sqrt_n_photostim": 0.4184741039759588,
+          "rotation_angle_photostim": 1.55500366556927
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 349,
+          "n_control": 268,
+          "n_stim": 81,
+          "bracket_norm_control": 1.6994259357452393,
+          "bn_sqrt_n_control": 0.2721259376193678,
+          "rotation_angle_control": 1.7395089972982853,
+          "bracket_norm_photostim": 4.386403560638428,
+          "bn_sqrt_n_photostim": 0.702386704009092,
+          "rotation_angle_photostim": 1.648475984203193
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 349,
+          "n_control": 268,
+          "n_stim": 81,
+          "bracket_norm_control": 2.217653751373291,
+          "bn_sqrt_n_control": 0.3551088009863308,
+          "rotation_angle_control": 1.5274139970492588,
+          "bracket_norm_photostim": 4.880187511444092,
+          "bn_sqrt_n_photostim": 0.7814554164301849,
+          "rotation_angle_photostim": 1.5591112221970174
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171016T121417.nwb",
+      "region": "ALM",
+      "n_units": 37,
+      "n_valid_trials": 220,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 220,
+          "n_control": 158,
+          "n_stim": 62,
+          "bracket_norm_control": 2.3432435989379883,
+          "bn_sqrt_n_control": 0.3852268746751661,
+          "rotation_angle_control": 1.40481394724181
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 220,
+          "n_control": 158,
+          "n_stim": 62,
+          "bracket_norm_control": 2.7410011291503906,
+          "bn_sqrt_n_control": 0.4506178098351651,
+          "rotation_angle_control": 0.9904049962127651
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 220,
+          "n_control": 158,
+          "n_stim": 62,
+          "bracket_norm_control": 3.060396909713745,
+          "bn_sqrt_n_control": 0.5031261527093847,
+          "rotation_angle_control": 1.1201842494839236
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171017T114425.nwb",
+      "region": "ALM",
+      "n_units": 53,
+      "n_valid_trials": 303,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 303,
+          "n_control": 222,
+          "n_stim": 81,
+          "bracket_norm_control": 2.5980937480926514,
+          "bn_sqrt_n_control": 0.3568756224295698,
+          "rotation_angle_control": 1.558400283745262,
+          "bracket_norm_photostim": 4.339841365814209,
+          "bn_sqrt_n_photostim": 0.5961230574560886,
+          "rotation_angle_photostim": 1.5633468358619689
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 303,
+          "n_control": 222,
+          "n_stim": 81,
+          "bracket_norm_control": 4.075450897216797,
+          "bn_sqrt_n_control": 0.5598062335868899,
+          "rotation_angle_control": 1.1603523492708936,
+          "bracket_norm_photostim": 5.6575026512146,
+          "bn_sqrt_n_photostim": 0.7771177547120407,
+          "rotation_angle_photostim": 1.7072040794174186
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 303,
+          "n_control": 222,
+          "n_stim": 81,
+          "bracket_norm_control": 3.9359028339385986,
+          "bn_sqrt_n_control": 0.5406378329170493,
+          "rotation_angle_control": 1.3709701096649975,
+          "bracket_norm_photostim": 4.9059977531433105,
+          "bn_sqrt_n_photostim": 0.6738906181027664,
+          "rotation_angle_photostim": 1.476382218554999
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171018T123550.nwb",
+      "region": "ALM",
+      "n_units": 67,
+      "n_valid_trials": 401,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 401,
+          "n_control": 280,
+          "n_stim": 121,
+          "bracket_norm_control": 2.5868778228759766,
+          "bn_sqrt_n_control": 0.3160374262384066,
+          "rotation_angle_control": 1.619842410174379,
+          "bracket_norm_photostim": 6.047666549682617,
+          "bn_sqrt_n_photostim": 0.7388400620269389,
+          "rotation_angle_photostim": 1.5608321521669983
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 401,
+          "n_control": 280,
+          "n_stim": 121,
+          "bracket_norm_control": 4.025251865386963,
+          "bn_sqrt_n_control": 0.49176278378850635,
+          "rotation_angle_control": 1.135079950683492,
+          "bracket_norm_photostim": 5.899825096130371,
+          "bn_sqrt_n_photostim": 0.7207783537936324,
+          "rotation_angle_photostim": 1.1669836303032306
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 401,
+          "n_control": 280,
+          "n_stim": 121,
+          "bracket_norm_control": 3.7876458168029785,
+          "bn_sqrt_n_control": 0.46273458485730373,
+          "rotation_angle_control": 1.2683001993425336,
+          "bracket_norm_photostim": 5.897584915161133,
+          "bn_sqrt_n_photostim": 0.7205046721293631,
+          "rotation_angle_photostim": 1.3243900911144095
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171019T123347.nwb",
+      "region": "ALM",
+      "n_units": 62,
+      "n_valid_trials": 349,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 349,
+          "n_control": 228,
+          "n_stim": 121,
+          "bracket_norm_control": 3.048422336578369,
+          "bn_sqrt_n_control": 0.3871500238956703,
+          "rotation_angle_control": 1.4580126741108401,
+          "bracket_norm_photostim": 3.5286998748779297,
+          "bn_sqrt_n_photostim": 0.4481453322550534,
+          "rotation_angle_photostim": 1.5789055754394803
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 349,
+          "n_control": 228,
+          "n_stim": 121,
+          "bracket_norm_control": 4.546341419219971,
+          "bn_sqrt_n_control": 0.5773859376271626,
+          "rotation_angle_control": 1.2530845303730507,
+          "bracket_norm_photostim": 4.1595988273620605,
+          "bn_sqrt_n_photostim": 0.5282695793448252,
+          "rotation_angle_photostim": 1.3038183678002229
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 349,
+          "n_control": 228,
+          "n_stim": 121,
+          "bracket_norm_control": 4.713884353637695,
+          "bn_sqrt_n_control": 0.5986639115761982,
+          "rotation_angle_control": 1.1653271058588615,
+          "bracket_norm_photostim": 3.741396903991699,
+          "bn_sqrt_n_photostim": 0.47515788196506537,
+          "rotation_angle_photostim": 1.3029389664550497
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORCD8_sub-BAYLORCD8_ses-20171020T124659.nwb",
+      "region": "ALM",
+      "n_units": 63,
+      "n_valid_trials": 456,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 456,
+          "n_control": 314,
+          "n_stim": 142,
+          "bracket_norm_control": 1.451941967010498,
+          "bn_sqrt_n_control": 0.18292749346703455,
+          "rotation_angle_control": 1.6591645220463043,
+          "bracket_norm_photostim": 3.0492660999298096,
+          "bn_sqrt_n_photostim": 0.38417141817495737,
+          "rotation_angle_photostim": 1.5268091294645227
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 456,
+          "n_control": 314,
+          "n_stim": 142,
+          "bracket_norm_control": 3.566626787185669,
+          "bn_sqrt_n_control": 0.44935273801307485,
+          "rotation_angle_control": 1.6259291196753922,
+          "bracket_norm_photostim": 4.254848957061768,
+          "bn_sqrt_n_photostim": 0.536060581263237,
+          "rotation_angle_photostim": 1.6655106040362744
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 456,
+          "n_control": 314,
+          "n_stim": 142,
+          "bracket_norm_control": 3.4092695713043213,
+          "bn_sqrt_n_control": 0.4295275922881439,
+          "rotation_angle_control": 1.4710337183982278,
+          "bracket_norm_photostim": 3.923048257827759,
+          "bn_sqrt_n_photostim": 0.4942576224532119,
+          "rotation_angle_photostim": 1.5441490924399603
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170610T122530.nwb",
+      "region": "ALM",
+      "n_units": 63,
+      "n_valid_trials": 368,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 368,
+          "n_control": 282,
+          "n_stim": 86,
+          "bracket_norm_control": 2.3652126789093018,
+          "bn_sqrt_n_control": 0.2979887879128989,
+          "rotation_angle_control": 1.6612271378047845,
+          "bracket_norm_photostim": 4.376193523406982,
+          "bn_sqrt_n_photostim": 0.5513485596203045,
+          "rotation_angle_photostim": 1.719327800176529
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 368,
+          "n_control": 282,
+          "n_stim": 86,
+          "bracket_norm_control": 4.547117233276367,
+          "bn_sqrt_n_control": 0.5728829229288258,
+          "rotation_angle_control": 1.2703880649943775,
+          "bracket_norm_photostim": 4.999382019042969,
+          "bn_sqrt_n_photostim": 0.6298629300664607,
+          "rotation_angle_photostim": 1.2504445210022552
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 368,
+          "n_control": 282,
+          "n_stim": 86,
+          "bracket_norm_control": 4.810934066772461,
+          "bn_sqrt_n_control": 0.6061207197432639,
+          "rotation_angle_control": 1.1108577086198757,
+          "bracket_norm_photostim": 5.585610389709473,
+          "bn_sqrt_n_photostim": 0.7037207624604683,
+          "rotation_angle_photostim": 1.0879207983649253
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170611T124136.nwb",
+      "region": "ALM",
+      "n_units": 60,
+      "n_valid_trials": 357,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 357,
+          "n_control": 273,
+          "n_stim": 84,
+          "bracket_norm_control": 2.4739608764648438,
+          "bn_sqrt_n_control": 0.31938697579056813,
+          "rotation_angle_control": 1.6238426545734816,
+          "bracket_norm_photostim": 4.59823751449585,
+          "bn_sqrt_n_photostim": 0.5936299105182871,
+          "rotation_angle_photostim": 1.5913271715295962
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 357,
+          "n_control": 273,
+          "n_stim": 84,
+          "bracket_norm_control": 4.133014678955078,
+          "bn_sqrt_n_control": 0.5335699007074604,
+          "rotation_angle_control": 1.4308615899200825,
+          "bracket_norm_photostim": 5.432684898376465,
+          "bn_sqrt_n_photostim": 0.701356604553486,
+          "rotation_angle_photostim": 1.4493989928351223
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 357,
+          "n_control": 273,
+          "n_stim": 84,
+          "bracket_norm_control": 4.997839450836182,
+          "bn_sqrt_n_control": 0.6452182986702317,
+          "rotation_angle_control": 1.3078416322146376,
+          "bracket_norm_photostim": 6.699498653411865,
+          "bn_sqrt_n_photostim": 0.8649015570867723,
+          "rotation_angle_photostim": 1.5117739323550299
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170612T115219.nwb",
+      "region": "ALM",
+      "n_units": 46,
+      "n_valid_trials": 398,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 398,
+          "n_control": 305,
+          "n_stim": 93,
+          "bracket_norm_control": 1.8901149034500122,
+          "bn_sqrt_n_control": 0.27868223872219433,
+          "rotation_angle_control": 1.4935057587693001,
+          "bracket_norm_photostim": 4.652630805969238,
+          "bn_sqrt_n_photostim": 0.6859929872986401,
+          "rotation_angle_photostim": 1.6889601924404154
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 398,
+          "n_control": 305,
+          "n_stim": 93,
+          "bracket_norm_control": 3.535767078399658,
+          "bn_sqrt_n_control": 0.5213204145473311,
+          "rotation_angle_control": 0.8932575930566413,
+          "bracket_norm_photostim": 4.760540962219238,
+          "bn_sqrt_n_photostim": 0.7019034718251207,
+          "rotation_angle_photostim": 1.18033123410275
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 398,
+          "n_control": 305,
+          "n_stim": 93,
+          "bracket_norm_control": 4.923756122589111,
+          "bn_sqrt_n_control": 0.7259682343441901,
+          "rotation_angle_control": 1.0911041697702804,
+          "bracket_norm_photostim": 4.965174674987793,
+          "bn_sqrt_n_photostim": 0.7320750667309558,
+          "rotation_angle_photostim": 1.183233993524325
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170613T123812.nwb",
+      "region": "ALM",
+      "n_units": 40,
+      "n_valid_trials": 444,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 444,
+          "n_control": 341,
+          "n_stim": 103,
+          "bracket_norm_control": 1.860676884651184,
+          "bn_sqrt_n_control": 0.29419884725620676,
+          "rotation_angle_control": 1.8817326812889315,
+          "bracket_norm_photostim": 2.669957160949707,
+          "bn_sqrt_n_photostim": 0.4221572941838924,
+          "rotation_angle_photostim": 1.40350630243835
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 444,
+          "n_control": 341,
+          "n_stim": 103,
+          "bracket_norm_control": 3.2028236389160156,
+          "bn_sqrt_n_control": 0.5064108821401656,
+          "rotation_angle_control": 1.4656315878493948,
+          "bracket_norm_photostim": 2.949446439743042,
+          "bn_sqrt_n_photostim": 0.46634842931312914,
+          "rotation_angle_photostim": 1.5016262068875001
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 444,
+          "n_control": 341,
+          "n_stim": 103,
+          "bracket_norm_control": 2.704785108566284,
+          "bn_sqrt_n_control": 0.42766407621876323,
+          "rotation_angle_control": 1.0754383210751963,
+          "bracket_norm_photostim": 3.769620418548584,
+          "bn_sqrt_n_photostim": 0.5960293218445382,
+          "rotation_angle_photostim": 1.3189871010613619
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL12_sub-BAYLORNL12_ses-20170614T094441.nwb",
+      "region": "ALM",
+      "n_units": 35,
+      "n_valid_trials": 342,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 342,
+          "n_control": 261,
+          "n_stim": 81,
+          "bracket_norm_control": 2.0508666038513184,
+          "bn_sqrt_n_control": 0.34665972722511296,
+          "rotation_angle_control": 1.5982559531026448,
+          "bracket_norm_photostim": 2.5607168674468994,
+          "bn_sqrt_n_photostim": 0.4328401511355652,
+          "rotation_angle_photostim": 1.3310443845146938
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 342,
+          "n_control": 261,
+          "n_stim": 81,
+          "bracket_norm_control": 4.067363262176514,
+          "bn_sqrt_n_control": 0.6875098733109879,
+          "rotation_angle_control": 1.3824372514206227,
+          "bracket_norm_photostim": 5.55037260055542,
+          "bn_sqrt_n_photostim": 0.9381842037375988,
+          "rotation_angle_photostim": 1.634249292005553
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 342,
+          "n_control": 261,
+          "n_stim": 81,
+          "bracket_norm_control": 3.300712823867798,
+          "bn_sqrt_n_control": 0.5579222973457693,
+          "rotation_angle_control": 1.0487070978289714,
+          "bracket_norm_photostim": 5.366952896118164,
+          "bn_sqrt_n_photostim": 0.9071806150163602,
+          "rotation_angle_photostim": 1.3758737301396915
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170602T114550.nwb",
+      "region": "ALM",
+      "n_units": 52,
+      "n_valid_trials": 479,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 479,
+          "n_control": 365,
+          "n_stim": 114,
+          "bracket_norm_control": 2.1983232498168945,
+          "bn_sqrt_n_control": 0.3048525845099787,
+          "rotation_angle_control": 1.6290949562648749,
+          "bracket_norm_photostim": 2.785468101501465,
+          "bn_sqrt_n_photostim": 0.38627492562049476,
+          "rotation_angle_photostim": 1.5488727422096402
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 479,
+          "n_control": 365,
+          "n_stim": 114,
+          "bracket_norm_control": 4.435994625091553,
+          "bn_sqrt_n_control": 0.6151617722480865,
+          "rotation_angle_control": 1.0051788946702016,
+          "bracket_norm_photostim": 5.069752216339111,
+          "bn_sqrt_n_photostim": 0.7030481373041488,
+          "rotation_angle_photostim": 1.1109087266069098
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 479,
+          "n_control": 365,
+          "n_stim": 114,
+          "bracket_norm_control": 4.693967342376709,
+          "bn_sqrt_n_control": 0.6509361514727945,
+          "rotation_angle_control": 0.9383176148590484,
+          "bracket_norm_photostim": 5.161391735076904,
+          "bn_sqrt_n_photostim": 0.7157562520606087,
+          "rotation_angle_photostim": 1.0285254605164436
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170603T153540.nwb",
+      "region": "ALM",
+      "n_units": 67,
+      "n_valid_trials": 432,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 432,
+          "n_control": 334,
+          "n_stim": 98,
+          "bracket_norm_control": 2.2904293537139893,
+          "bn_sqrt_n_control": 0.27982048148060934,
+          "rotation_angle_control": 1.6087061039293014,
+          "bracket_norm_photostim": 4.543878555297852,
+          "bn_sqrt_n_photostim": 0.5551231183232694,
+          "rotation_angle_photostim": 1.4887740338534776
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 432,
+          "n_control": 334,
+          "n_stim": 98,
+          "bracket_norm_control": 4.04133939743042,
+          "bn_sqrt_n_control": 0.4937281886393197,
+          "rotation_angle_control": 1.0402419250178851,
+          "bracket_norm_photostim": 4.997371196746826,
+          "bn_sqrt_n_photostim": 0.6105260623487638,
+          "rotation_angle_photostim": 1.1500435574165473
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 432,
+          "n_control": 334,
+          "n_stim": 98,
+          "bracket_norm_control": 4.778025150299072,
+          "bn_sqrt_n_control": 0.5837286777324894,
+          "rotation_angle_control": 1.2120365306651162,
+          "bracket_norm_photostim": 6.762218952178955,
+          "bn_sqrt_n_photostim": 0.8261365320033794,
+          "rotation_angle_photostim": 1.2668420882386355
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170604T150059.nwb",
+      "region": "ALM",
+      "n_units": 67,
+      "n_valid_trials": 403,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 403,
+          "n_control": 296,
+          "n_stim": 107,
+          "bracket_norm_control": 2.040292978286743,
+          "bn_sqrt_n_control": 0.24926145948136252,
+          "rotation_angle_control": 1.399738652925617,
+          "bracket_norm_photostim": 3.641047477722168,
+          "bn_sqrt_n_photostim": 0.4448247472282439,
+          "rotation_angle_photostim": 1.4835128925472638
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 403,
+          "n_control": 296,
+          "n_stim": 107,
+          "bracket_norm_control": 3.339372158050537,
+          "bn_sqrt_n_control": 0.40796924104794996,
+          "rotation_angle_control": 0.8538095892412695,
+          "bracket_norm_photostim": 4.984866142272949,
+          "bn_sqrt_n_photostim": 0.6089983267920449,
+          "rotation_angle_photostim": 1.145579551369285
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 403,
+          "n_control": 296,
+          "n_stim": 107,
+          "bracket_norm_control": 4.9222211837768555,
+          "bn_sqrt_n_control": 0.6013450270208534,
+          "rotation_angle_control": 1.1072553116506152,
+          "bracket_norm_photostim": 6.946863651275635,
+          "bn_sqrt_n_photostim": 0.848694472295358,
+          "rotation_angle_photostim": 1.2431374695115074
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170605T123139.nwb",
+      "region": "ALM",
+      "n_units": 58,
+      "n_valid_trials": 314,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 314,
+          "n_control": 243,
+          "n_stim": 71,
+          "bracket_norm_control": 2.496924638748169,
+          "bn_sqrt_n_control": 0.32786226743357344,
+          "rotation_angle_control": 1.743598389527493
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 314,
+          "n_control": 243,
+          "n_stim": 71,
+          "bracket_norm_control": 4.568953514099121,
+          "bn_sqrt_n_control": 0.5999329878382497,
+          "rotation_angle_control": 1.140516897254999
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 314,
+          "n_control": 243,
+          "n_stim": 71,
+          "bracket_norm_control": 4.029350280761719,
+          "bn_sqrt_n_control": 0.5290796121091428,
+          "rotation_angle_control": 1.2855669957208216
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170606T094050.nwb",
+      "region": "ALM",
+      "n_units": 37,
+      "n_valid_trials": 339,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 339,
+          "n_control": 259,
+          "n_stim": 80,
+          "bracket_norm_control": 2.1553680896759033,
+          "bn_sqrt_n_control": 0.354340331213001,
+          "rotation_angle_control": 1.6775852253781902,
+          "bracket_norm_photostim": 4.302491664886475,
+          "bn_sqrt_n_photostim": 0.7073252725970771,
+          "rotation_angle_photostim": 1.6224308141225168
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 339,
+          "n_control": 259,
+          "n_stim": 80,
+          "bracket_norm_control": 3.0221598148345947,
+          "bn_sqrt_n_control": 0.4968400130337535,
+          "rotation_angle_control": 1.1198733509505219,
+          "bracket_norm_photostim": 3.7250635623931885,
+          "bn_sqrt_n_photostim": 0.6123966773055268,
+          "rotation_angle_photostim": 1.492992899040654
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 339,
+          "n_control": 259,
+          "n_stim": 80,
+          "bracket_norm_control": 3.6421732902526855,
+          "bn_sqrt_n_control": 0.5987696005081626,
+          "rotation_angle_control": 1.2249110046231186,
+          "bracket_norm_photostim": 5.482919692993164,
+          "bn_sqrt_n_photostim": 0.9013864450046767,
+          "rotation_angle_photostim": 1.5378412385083848
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL14_sub-BAYLORNL14_ses-20170607T130355.nwb",
+      "region": "ALM",
+      "n_units": 27,
+      "n_valid_trials": 313,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 313,
+          "n_control": 226,
+          "n_stim": 87,
+          "bracket_norm_control": 1.543884515762329,
+          "bn_sqrt_n_control": 0.2971207135910252,
+          "rotation_angle_control": 1.4498453743592594,
+          "bracket_norm_photostim": 3.29555082321167,
+          "bn_sqrt_n_photostim": 0.6342290516364502,
+          "rotation_angle_photostim": 1.4051685706753716
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 313,
+          "n_control": 226,
+          "n_stim": 87,
+          "bracket_norm_control": 2.364816427230835,
+          "bn_sqrt_n_control": 0.4551091336152572,
+          "rotation_angle_control": 1.1121071789642332,
+          "bracket_norm_photostim": 4.549401760101318,
+          "bn_sqrt_n_photostim": 0.8755327769487511,
+          "rotation_angle_photostim": 1.2470096800867476
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 313,
+          "n_control": 226,
+          "n_stim": 87,
+          "bracket_norm_control": 2.6965928077697754,
+          "bn_sqrt_n_control": 0.5189595278202295,
+          "rotation_angle_control": 1.0615566451492522,
+          "bracket_norm_photostim": 3.5043628215789795,
+          "bn_sqrt_n_photostim": 0.6744149394589134,
+          "rotation_angle_photostim": 1.1441948838749016
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170602T095359.nwb",
+      "region": "ALM",
+      "n_units": 34,
+      "n_valid_trials": 280,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 280,
+          "n_control": 222,
+          "n_stim": 58,
+          "bracket_norm_control": 2.104180097579956,
+          "bn_sqrt_n_control": 0.36086390961998865,
+          "rotation_angle_control": 1.496206167318156,
+          "bracket_norm_photostim": 3.241347551345825,
+          "bn_sqrt_n_photostim": 0.5558865190109445,
+          "rotation_angle_photostim": 1.5776434387197595
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 280,
+          "n_control": 222,
+          "n_stim": 58,
+          "bracket_norm_control": 3.331665277481079,
+          "bn_sqrt_n_control": 0.5713758812564291,
+          "rotation_angle_control": 1.536875651085738,
+          "bracket_norm_photostim": 3.8066046237945557,
+          "bn_sqrt_n_photostim": 0.6528273071776984,
+          "rotation_angle_photostim": 1.79387359584681
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 280,
+          "n_control": 222,
+          "n_stim": 58,
+          "bracket_norm_control": 3.7021121978759766,
+          "bn_sqrt_n_control": 0.6349070039745537,
+          "rotation_angle_control": 1.4786901714163663,
+          "bracket_norm_photostim": 4.160216331481934,
+          "bn_sqrt_n_photostim": 0.7134712147359101,
+          "rotation_angle_photostim": 1.7112602854515444
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170603T122807.nwb",
+      "region": "ALM",
+      "n_units": 51,
+      "n_valid_trials": 407,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 407,
+          "n_control": 325,
+          "n_stim": 82,
+          "bracket_norm_control": 2.2968802452087402,
+          "bn_sqrt_n_control": 0.32162756627631706,
+          "rotation_angle_control": 1.586167157579918,
+          "bracket_norm_photostim": 4.2003703117370605,
+          "bn_sqrt_n_photostim": 0.5881694893067928,
+          "rotation_angle_photostim": 1.5209436746161984
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 407,
+          "n_control": 325,
+          "n_stim": 82,
+          "bracket_norm_control": 3.504377603530884,
+          "bn_sqrt_n_control": 0.4907110165138101,
+          "rotation_angle_control": 1.2355648424840107,
+          "bracket_norm_photostim": 5.694428443908691,
+          "bn_sqrt_n_photostim": 0.7973794739927951,
+          "rotation_angle_photostim": 1.631290461347011
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 407,
+          "n_control": 325,
+          "n_stim": 82,
+          "bracket_norm_control": 4.284182071685791,
+          "bn_sqrt_n_control": 0.5999054831331472,
+          "rotation_angle_control": 1.2271255240505479,
+          "bracket_norm_photostim": 6.819953441619873,
+          "bn_sqrt_n_photostim": 0.954984497829859,
+          "rotation_angle_photostim": 1.5214999403764469
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170604T121032.nwb",
+      "region": "ALM",
+      "n_units": 27,
+      "n_valid_trials": 269,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 269,
+          "n_control": 223,
+          "n_stim": 46,
+          "bracket_norm_control": 1.9090259075164795,
+          "bn_sqrt_n_control": 0.367392207198203,
+          "rotation_angle_control": 1.7118186846828436,
+          "bracket_norm_photostim": 4.117697238922119,
+          "bn_sqrt_n_photostim": 0.7924512031110214,
+          "rotation_angle_photostim": 1.6595375142349684
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 269,
+          "n_control": 223,
+          "n_stim": 46,
+          "bracket_norm_control": 2.960376262664795,
+          "bn_sqrt_n_control": 0.5697246773840325,
+          "rotation_angle_control": 1.3367023629121035,
+          "bracket_norm_photostim": 5.455354690551758,
+          "bn_sqrt_n_photostim": 1.0498834997049815,
+          "rotation_angle_photostim": 1.5637647657181595
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 269,
+          "n_control": 223,
+          "n_stim": 46,
+          "bracket_norm_control": 3.0725913047790527,
+          "bn_sqrt_n_control": 0.5913204723079631,
+          "rotation_angle_control": 1.2689281872099634,
+          "bracket_norm_photostim": 4.44890022277832,
+          "bn_sqrt_n_photostim": 0.8561912470729497,
+          "rotation_angle_photostim": 1.580308938501095
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170605T093327.nwb",
+      "region": "ALM",
+      "n_units": 32,
+      "n_valid_trials": 211,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 211,
+          "n_control": 176,
+          "n_stim": 35,
+          "bracket_norm_control": 1.8294360637664795,
+          "bn_sqrt_n_control": 0.3234016616091257,
+          "rotation_angle_control": 1.3651046086207541
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 211,
+          "n_control": 176,
+          "n_stim": 35,
+          "bracket_norm_control": 3.5242645740509033,
+          "bn_sqrt_n_control": 0.6230078447517282,
+          "rotation_angle_control": 0.8671280116451222
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 211,
+          "n_control": 176,
+          "n_stim": 35,
+          "bracket_norm_control": 3.7565486431121826,
+          "bn_sqrt_n_control": 0.664070254850437,
+          "rotation_angle_control": 1.0570021989116638
+        }
+      }
+    },
+    {
+      "file": "sub-BAYLORNL15_sub-BAYLORNL15_ses-20170607T094337.nwb",
+      "region": "ALM",
+      "n_units": 33,
+      "n_valid_trials": 276,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 276,
+          "n_control": 217,
+          "n_stim": 59,
+          "bracket_norm_control": 2.1670982837677,
+          "bn_sqrt_n_control": 0.37724338946389696,
+          "rotation_angle_control": 1.6633959658499573,
+          "bracket_norm_photostim": 3.361280679702759,
+          "bn_sqrt_n_photostim": 0.5851238617318311,
+          "rotation_angle_photostim": 1.518426497559898
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 276,
+          "n_control": 217,
+          "n_stim": 59,
+          "bracket_norm_control": 3.0130774974823,
+          "bn_sqrt_n_control": 0.5245094679745788,
+          "rotation_angle_control": 1.115139377930395,
+          "bracket_norm_photostim": 3.4686238765716553,
+          "bn_sqrt_n_photostim": 0.6038099138255595,
+          "rotation_angle_photostim": 1.342270456084416
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 276,
+          "n_control": 217,
+          "n_stim": 59,
+          "bracket_norm_control": 3.19498872756958,
+          "bn_sqrt_n_control": 0.5561761485001901,
+          "rotation_angle_control": 1.2661303402606994,
+          "bracket_norm_photostim": 5.543251037597656,
+          "bn_sqrt_n_photostim": 0.9649561469989899,
+          "rotation_angle_photostim": 1.536532486550342
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314746_sub-anm00314746_ses-20151020T093604.nwb",
+      "region": "ALM",
+      "n_units": 23,
+      "n_valid_trials": 276,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 276,
+          "n_control": 213,
+          "n_stim": 63,
+          "bracket_norm_control": 1.7755038738250732,
+          "bn_sqrt_n_control": 0.3702181499067016,
+          "rotation_angle_control": 1.5596381038875706
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 276,
+          "n_control": 213,
+          "n_stim": 63,
+          "bracket_norm_control": 2.0759716033935547,
+          "bn_sqrt_n_control": 0.4328700024807331,
+          "rotation_angle_control": 0.6354990084391073
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 276,
+          "n_control": 213,
+          "n_stim": 63,
+          "bracket_norm_control": 3.518432140350342,
+          "bn_sqrt_n_control": 0.7336438161447311,
+          "rotation_angle_control": 0.9731363442211634
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314746_sub-anm00314746_ses-20151021T112541.nwb",
+      "region": "ALM",
+      "n_units": 19,
+      "n_valid_trials": 246,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 246,
+          "n_control": 191,
+          "n_stim": 55,
+          "bracket_norm_control": 1.6209716796875,
+          "bn_sqrt_n_control": 0.37187640747890494,
+          "rotation_angle_control": 1.3916484321057507
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 246,
+          "n_control": 191,
+          "n_stim": 55,
+          "bracket_norm_control": 2.328850030899048,
+          "bn_sqrt_n_control": 0.5342748389131855,
+          "rotation_angle_control": 1.0849593726664122
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 246,
+          "n_control": 191,
+          "n_stim": 55,
+          "bracket_norm_control": 2.250352621078491,
+          "bn_sqrt_n_control": 0.5162662980322642,
+          "rotation_angle_control": 0.8291760026255999
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314746_sub-anm00314746_ses-20151022T151738.nwb",
+      "region": "ALM",
+      "n_units": 21,
+      "n_valid_trials": 258,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 258,
+          "n_control": 202,
+          "n_stim": 56,
+          "bracket_norm_control": 1.6140626668930054,
+          "bn_sqrt_n_control": 0.352217349878071,
+          "rotation_angle_control": 1.5522424560684884,
+          "bracket_norm_photostim": 2.153212308883667,
+          "bn_sqrt_n_photostim": 0.46986944727476376,
+          "rotation_angle_photostim": 1.2369005228524577
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 258,
+          "n_control": 202,
+          "n_stim": 56,
+          "bracket_norm_control": 2.652127981185913,
+          "bn_sqrt_n_control": 0.5787417726902316,
+          "rotation_angle_control": 1.0599991468626482,
+          "bracket_norm_photostim": 3.316533088684082,
+          "bn_sqrt_n_photostim": 0.7237268535104998,
+          "rotation_angle_photostim": 1.286427945763718
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 258,
+          "n_control": 202,
+          "n_stim": 56,
+          "bracket_norm_control": 2.3337841033935547,
+          "bn_sqrt_n_control": 0.5092734433088386,
+          "rotation_angle_control": 1.1824332072558057,
+          "bracket_norm_photostim": 4.2954630851745605,
+          "bn_sqrt_n_photostim": 0.9373468920333795,
+          "rotation_angle_photostim": 1.4952807331408084
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314756_sub-anm00314756_ses-20151020T194211.nwb",
+      "region": "ALM",
+      "n_units": 20,
+      "n_valid_trials": 210,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 210,
+          "n_control": 164,
+          "n_stim": 46,
+          "bracket_norm_control": 1.8549203872680664,
+          "bn_sqrt_n_control": 0.4147728078781632,
+          "rotation_angle_control": 1.6920189045975356
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 210,
+          "n_control": 164,
+          "n_stim": 46,
+          "bracket_norm_control": 2.897289276123047,
+          "bn_sqrt_n_control": 0.6478535771892291,
+          "rotation_angle_control": 1.0283056181513324
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 210,
+          "n_control": 164,
+          "n_stim": 46,
+          "bracket_norm_control": 3.951354742050171,
+          "bn_sqrt_n_control": 0.8835497806440329,
+          "rotation_angle_control": 1.2721857215222798
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314757_sub-anm00314757_ses-20151020T173731.nwb",
+      "region": "ALM",
+      "n_units": 13,
+      "n_valid_trials": 246,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 246,
+          "n_control": 192,
+          "n_stim": 54,
+          "bracket_norm_control": 1.6267303228378296,
+          "bn_sqrt_n_control": 0.4511738146418372,
+          "rotation_angle_control": 1.6806738064683737,
+          "bracket_norm_photostim": 2.2733371257781982,
+          "bn_sqrt_n_photostim": 0.6305102748776324,
+          "rotation_angle_photostim": 1.5860858491529324
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 246,
+          "n_control": 192,
+          "n_stim": 54,
+          "bracket_norm_control": 1.5332751274108887,
+          "bn_sqrt_n_control": 0.4252540070210416,
+          "rotation_angle_control": 0.8121849566599529,
+          "bracket_norm_photostim": 2.3350183963775635,
+          "bn_sqrt_n_photostim": 0.6476175813300772,
+          "rotation_angle_photostim": 1.3142610475703338
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 246,
+          "n_control": 192,
+          "n_stim": 54,
+          "bracket_norm_control": 2.3950436115264893,
+          "bn_sqrt_n_control": 0.6642655806408625,
+          "rotation_angle_control": 1.2705662408307967,
+          "bracket_norm_photostim": 2.110616683959961,
+          "bn_sqrt_n_photostim": 0.5853797443744164,
+          "rotation_angle_photostim": 0.8613609826166163
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314757_sub-anm00314757_ses-20151021T180248.nwb",
+      "region": "ALM",
+      "n_units": 25,
+      "n_valid_trials": 34,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 34,
+          "n_control": 27,
+          "n_stim": 7
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 34,
+          "n_control": 27,
+          "n_stim": 7
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 34,
+          "n_control": 27,
+          "n_stim": 7
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314758_sub-anm00314758_ses-20151020T104930.nwb",
+      "region": "ALM",
+      "n_units": 24,
+      "n_valid_trials": 262,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 262,
+          "n_control": 199,
+          "n_stim": 63,
+          "bracket_norm_control": 1.385990023612976,
+          "bn_sqrt_n_control": 0.28291402886998335,
+          "rotation_angle_control": 1.5659339628113338,
+          "bracket_norm_photostim": 3.0287516117095947,
+          "bn_sqrt_n_photostim": 0.618241333860056,
+          "rotation_angle_photostim": 1.4160796366736867
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 262,
+          "n_control": 199,
+          "n_stim": 63,
+          "bracket_norm_control": 1.843265414237976,
+          "bn_sqrt_n_control": 0.37625497711690903,
+          "rotation_angle_control": 0.6374982871325926,
+          "bracket_norm_photostim": 4.0764594078063965,
+          "bn_sqrt_n_photostim": 0.8321037921911465,
+          "rotation_angle_photostim": 1.3087638031675284
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 262,
+          "n_control": 199,
+          "n_stim": 63,
+          "bracket_norm_control": 2.44018292427063,
+          "bn_sqrt_n_control": 0.49810025362629745,
+          "rotation_angle_control": 0.7447592118122246,
+          "bracket_norm_photostim": 3.987061023712158,
+          "bn_sqrt_n_photostim": 0.8138554234527942,
+          "rotation_angle_photostim": 1.2043978802712154
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314758_sub-anm00314758_ses-20151021T101014.nwb",
+      "region": "ALM",
+      "n_units": 14,
+      "n_valid_trials": 295,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 295,
+          "n_control": 227,
+          "n_stim": 68,
+          "bracket_norm_control": 1.4475314617156982,
+          "bn_sqrt_n_control": 0.38686905616544454,
+          "rotation_angle_control": 1.6020154244709197,
+          "bracket_norm_photostim": 2.2571754455566406,
+          "bn_sqrt_n_photostim": 0.6032555127936976,
+          "rotation_angle_photostim": 1.569297246483511
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 295,
+          "n_control": 227,
+          "n_stim": 68,
+          "bracket_norm_control": 2.246474027633667,
+          "bn_sqrt_n_control": 0.6003954385493798,
+          "rotation_angle_control": 1.662686844538179,
+          "bracket_norm_photostim": 2.0683374404907227,
+          "bn_sqrt_n_photostim": 0.5527864330395157,
+          "rotation_angle_photostim": 1.4631660162729683
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 295,
+          "n_control": 227,
+          "n_stim": 68,
+          "bracket_norm_control": 2.2269694805145264,
+          "bn_sqrt_n_control": 0.5951826290633789,
+          "rotation_angle_control": 1.5029866166098809,
+          "bracket_norm_photostim": 2.153128147125244,
+          "bn_sqrt_n_photostim": 0.57544770259729,
+          "rotation_angle_photostim": 1.6571008697330403
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314758_sub-anm00314758_ses-20151022T112047.nwb",
+      "region": "ALM",
+      "n_units": 10,
+      "n_valid_trials": 257,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 257,
+          "n_control": 202,
+          "n_stim": 55,
+          "bracket_norm_control": 0.7245025038719177,
+          "bn_sqrt_n_control": 0.229107808273022,
+          "rotation_angle_control": 1.5874922572913985
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 257,
+          "n_control": 202,
+          "n_stim": 55,
+          "bracket_norm_control": 2.4913876056671143,
+          "bn_sqrt_n_control": 0.7878459368221502,
+          "rotation_angle_control": 1.5707963581130482
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 257,
+          "n_control": 202,
+          "n_stim": 55,
+          "bracket_norm_control": 1.9244191646575928,
+          "bn_sqrt_n_control": 0.6085547733196599,
+          "rotation_angle_control": 1.5707962912157374
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314758_sub-anm00314758_ses-20151023T094901.nwb",
+      "region": "ALM",
+      "n_units": 14,
+      "n_valid_trials": 189,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 189,
+          "n_control": 146,
+          "n_stim": 43,
+          "bracket_norm_control": 1.7676748037338257,
+          "bn_sqrt_n_control": 0.4724309633432033,
+          "rotation_angle_control": 1.4038325946129901,
+          "bracket_norm_photostim": 3.0924839973449707,
+          "bn_sqrt_n_photostim": 0.8265011137247154,
+          "rotation_angle_photostim": 1.663148712384627
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 189,
+          "n_control": 146,
+          "n_stim": 43,
+          "bracket_norm_control": 1.3294048309326172,
+          "bn_sqrt_n_control": 0.3552983861194278,
+          "rotation_angle_control": 0.6037840542044602,
+          "bracket_norm_photostim": 1.8145277500152588,
+          "bn_sqrt_n_photostim": 0.4849529399536352,
+          "rotation_angle_photostim": 1.067009700668638
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 189,
+          "n_control": 146,
+          "n_stim": 43,
+          "bracket_norm_control": 2.023298978805542,
+          "bn_sqrt_n_control": 0.5407493978357092,
+          "rotation_angle_control": 0.8551970415752468,
+          "bracket_norm_photostim": 1.8488346338272095,
+          "bn_sqrt_n_photostim": 0.4941218403273624,
+          "rotation_angle_photostim": 0.7113174853304007
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314760_sub-anm00314760_ses-20151020T155230.nwb",
+      "region": "ALM",
+      "n_units": 23,
+      "n_valid_trials": 321,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 321,
+          "n_control": 246,
+          "n_stim": 75,
+          "bracket_norm_control": 1.1841845512390137,
+          "bn_sqrt_n_control": 0.24691954783704298,
+          "rotation_angle_control": 1.5238657010770618,
+          "bracket_norm_photostim": 1.6626346111297607,
+          "bn_sqrt_n_photostim": 0.3466832817307344,
+          "rotation_angle_photostim": 1.3412144106275736
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 321,
+          "n_control": 246,
+          "n_stim": 75,
+          "bracket_norm_control": 3.106482982635498,
+          "bn_sqrt_n_control": 0.6477464789025149,
+          "rotation_angle_control": 1.3975482889347148,
+          "bracket_norm_photostim": 3.5121099948883057,
+          "bn_sqrt_n_photostim": 0.732325557688131,
+          "rotation_angle_photostim": 1.3590476991403952
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 321,
+          "n_control": 246,
+          "n_stim": 75,
+          "bracket_norm_control": 3.335355758666992,
+          "bn_sqrt_n_control": 0.695469751690338,
+          "rotation_angle_control": 1.342101751677838,
+          "bracket_norm_photostim": 3.2212703227996826,
+          "bn_sqrt_n_photostim": 0.67168129387802,
+          "rotation_angle_photostim": 1.3495366257608337
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314760_sub-anm00314760_ses-20151021T164427.nwb",
+      "region": "ALM",
+      "n_units": 39,
+      "n_valid_trials": 280,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 280,
+          "n_control": 218,
+          "n_stim": 62,
+          "bracket_norm_control": 2.22633695602417,
+          "bn_sqrt_n_control": 0.35649922651618776,
+          "rotation_angle_control": 1.5301240175447732,
+          "bracket_norm_photostim": 4.59269380569458,
+          "bn_sqrt_n_photostim": 0.7354195800979326,
+          "rotation_angle_photostim": 1.6205601845921742
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 280,
+          "n_control": 218,
+          "n_stim": 62,
+          "bracket_norm_control": 5.307729721069336,
+          "bn_sqrt_n_control": 0.8499169611312228,
+          "rotation_angle_control": 1.225524231845952,
+          "bracket_norm_photostim": 4.383815288543701,
+          "bn_sqrt_n_photostim": 0.7019722487770182,
+          "rotation_angle_photostim": 1.0557206150531289
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 280,
+          "n_control": 218,
+          "n_stim": 62,
+          "bracket_norm_control": 5.105981826782227,
+          "bn_sqrt_n_control": 0.8176114432849642,
+          "rotation_angle_control": 1.2536597208245324,
+          "bracket_norm_photostim": 6.807803630828857,
+          "bn_sqrt_n_photostim": 1.090121026872194,
+          "rotation_angle_photostim": 1.38915257686923
+        }
+      }
+    },
+    {
+      "file": "sub-anm00314760_sub-anm00314760_ses-20151022T163913.nwb",
+      "region": "ALM",
+      "n_units": 10,
+      "n_valid_trials": 134,
+      "alignment_columns_available": [
+        "start_time",
+        "pole_in_time",
+        "stop_time_minus_2s"
+      ],
+      "windows": {
+        "v5_original__start_time_0.0_0.3": {
+          "n_valid_trials": 134,
+          "n_control": 106,
+          "n_stim": 28,
+          "bracket_norm_control": 1.478119134902954,
+          "bn_sqrt_n_control": 0.46742231193710226,
+          "rotation_angle_control": 1.3284780346556149
+        },
+        "late_delay__pole_in_time_2.5_3.0": {
+          "n_valid_trials": 134,
+          "n_control": 106,
+          "n_stim": 28,
+          "bracket_norm_control": 2.6444597244262695,
+          "bn_sqrt_n_control": 0.836251590976822,
+          "rotation_angle_control": 1.1022278488531168
+        },
+        "response__stop_time_minus2_0.5_1.0": {
+          "n_valid_trials": 134,
+          "n_control": 106,
+          "n_stim": 28,
+          "bracket_norm_control": 2.3338329792022705,
+          "bn_sqrt_n_control": 0.7380227892695553,
+          "rotation_angle_control": 0.9423412790684087
+        }
+      }
+    }
+  ],
+  "total_time_sec": 34.537118434906006
+}

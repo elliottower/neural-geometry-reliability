@@ -1,0 +1,62 @@
+{
+  "source": "experiments/crossval/results/svoboda_bracket_norm_v6",
+  "windows": {
+    "v5_original__start_time_0.0_0.3": {
+      "n_sessions": 32,
+      "median_n_control": 236.5,
+      "median_n_photostim": 81.5,
+      "sessions_with_fewer_photostim_trials": 32,
+      "observed_ratio_mean": 1.7004951126760748,
+      "expected_ratio_from_trial_counts_mean": 1.7581366696023601,
+      "sessions_above_expected": 14,
+      "wilcoxon_p_observed_vs_expected": 0.35953784734010696,
+      "eg_times_sqrt_trials_control": 5.311741398466994,
+      "eg_times_sqrt_trials_photostim": 5.071942926516398,
+      "wilcoxon_p_scaled": 0.1657568528316915,
+      "rho_observed_vs_expected": 0.2166422287390029,
+      "rho_p": 0.23366801846453583,
+      "noise_floor_control_mean": 0.36203447347819895,
+      "noise_floor_photostim_mean": 0.637547058555985,
+      "eg_control_mean": 0.34034817756040925,
+      "eg_photostim_mean": 0.5695527305113656
+    },
+    "late_delay__pole_in_time_2.5_3.0": {
+      "n_sessions": 32,
+      "median_n_control": 236.5,
+      "median_n_photostim": 81.5,
+      "sessions_with_fewer_photostim_trials": 32,
+      "observed_ratio_mean": 1.316319182834483,
+      "expected_ratio_from_trial_counts_mean": 1.7581366696023601,
+      "sessions_above_expected": 3,
+      "wilcoxon_p_observed_vs_expected": 8.74791294336319e-06,
+      "eg_times_sqrt_trials_control": 8.689870546455088,
+      "eg_times_sqrt_trials_photostim": 6.26961000407376,
+      "wilcoxon_p_scaled": 2.980232238769531e-07,
+      "rho_observed_vs_expected": 0.10153958944281524,
+      "rho_p": 0.580280945410639,
+      "noise_floor_control_mean": 0.36203447347819895,
+      "noise_floor_photostim_mean": 0.637547058555985,
+      "eg_control_mean": 0.5521319104063769,
+      "eg_photostim_mean": 0.6938164262416298
+    },
+    "response__stop_time_minus2_0.5_1.0": {
+      "n_sessions": 32,
+      "median_n_control": 236.5,
+      "median_n_photostim": 81.5,
+      "sessions_with_fewer_photostim_trials": 32,
+      "observed_ratio_mean": 1.3097544772698149,
+      "expected_ratio_from_trial_counts_mean": 1.7581366696023601,
+      "sessions_above_expected": 2,
+      "wilcoxon_p_observed_vs_expected": 5.122274160385132e-08,
+      "eg_times_sqrt_trials_control": 9.352488966788577,
+      "eg_times_sqrt_trials_photostim": 6.873753091018001,
+      "wilcoxon_p_scaled": 1.1641532182693481e-08,
+      "rho_observed_vs_expected": 0.2723607038123167,
+      "rho_p": 0.13153359478495946,
+      "noise_floor_control_mean": 0.36203447347819895,
+      "noise_floor_photostim_mean": 0.637547058555985,
+      "eg_control_mean": 0.5940883222351623,
+      "eg_photostim_mean": 0.7637802695394111
+    }
+  }
+}
